@@ -1,0 +1,9 @@
+:HL["/concept-3/_next/static/chunks/0z86h7c_fchf7.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Space+Mono:wght@400;700&family=Noto+Kufi+Arabic:wght@500;700&display=swap","style"]
+:HL["https://images.pexels.com/photos/30353222/pexels-photo-30353222.jpeg?auto=compress&cs=tinysrgb&w=900","image"]
+:HL["https://images.pexels.com/photos/19012045/pexels-photo-19012045.jpeg?auto=compress&cs=tinysrgb&w=600","image"]
+:HL["https://images.pexels.com/photos/14824331/pexels-photo-14824331.jpeg?auto=compress&cs=tinysrgb&w=600","image"]
+:HL["https://images.pexels.com/photos/19012051/pexels-photo-19012051.jpeg?auto=compress&cs=tinysrgb&w=1800","image"]
+:HL["https://images.pexels.com/photos/13007642/pexels-photo-13007642.jpeg?auto=compress&cs=tinysrgb&w=1000","image"]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"-iZUTuCC3-_OgEcv2tYs8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
