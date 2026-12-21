@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/concept-3/_next/static/chunks/2in2dll9-8x-s.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/concept-3/_next/static/chunks/06i_td88pg3uy.js"
+b:I[75418,["$3","$a"],"LeadForm"]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"children":[["$","section",null,{"className":"bg-signal text-white","children":["$","div",null,{"className":"mx-auto max-w-[1500px] px-5 pb-16 pt-12 md:px-10 md:pb-24 md:pt-20","children":[["$","p",null,{"className":"eyebrow mb-4","children":"Careers"}],["$","h1",null,{"className":"display text-[clamp(3rem,10.5vw,10rem)] uppercase","children":["Want to work",["$","br",null,{}],"with us?"]}],["$","p",null,{"className":"mt-8 max-w-xl text-xl","children":"Send us your CV. If we like your profile, we will call you. Join 50+ colleagues helping people find the right electronics across the UAE."}]]}]}],["$","div",null,{"className":"mx-auto grid max-w-[1500px] gap-14 px-5 py-16 md:px-10 md:py-24 lg:grid-cols-12","children":[["$","div",null,{"className":"space-y-8 lg:col-span-4","children":[["$","div",null,{"className":"border-t border-ink pt-5","children":[["$","p",null,{"className":"eyebrow mb-2 text-mute","children":"Email"}],["$","a",null,{"href":"mailto:info@gameoverplus.net","className":"text-xl font-semibold hover:text-signal","children":"info@gameoverplus.net"}]]}],["$","div",null,{"className":"border-t border-ink pt-5","children":[["$","p",null,{"className":"eyebrow mb-2 text-mute","children":"Contact number"}],["$","a",null,{"href":"tel:+971554663916","className":"text-xl font-semibold hover:text-signal","children":"(+971) 55 466 3916"}]]}]]}],["$","div",null,{"className":"lg:col-span-8","children":["$","$Lb",null,{"endpoint":"/api/careers","submitLabel":"Submit application →","successTitle":"Application sent.","successText":"Thank you for your interest in Game Over Electronics. If we like your profile, we will call you.","fields":[{"name":"name","label":"Name","required":true},{"name":"email","label":"E-mail","type":"email","required":true},{"name":"phone","label":"Phone","type":"tel","required":true},{"name":"address","label":"Address"},{"name":"cvLink","label":"Link to your CV","type":"url","placeholder":"Google Drive, Dropbox, LinkedIn…"},{"name":"message","label":"Message","textarea":true}]}]}]]}]]}],[["$","script","script-0",{"src":"/concept-3/_next/static/chunks/06i_td88pg3uy.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"careers","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Careers — Game Over Electronics"}],["$","meta","1",{"name":"description","content":"Game Over Electronics is a Dubai electronics retailer with 17+ branches across the UAE. Mobile phones, laptops, gaming laptops, gaming gear, accessories and repairs."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$8"}},"a":"$@15","u":"$@16","b":"-iZUTuCC3-_OgEcv2tYs8"}
+e:null
+16:true
+8:300
+8:C
+15:0
+6:"$undefined"
+14:"$undefined"
+f:"$undefined"
