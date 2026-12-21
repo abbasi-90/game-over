@@ -1,0 +1,1763 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Over DXB — Gaming laptops, handhelds &amp; accessories in Dubai</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Shop gaming laptops, handhelds, computers and accessories at Game Over DXB. Black Friday: up to 70% off.">
+<link rel="icon" href=IMG[0]>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.1.0/400.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.1.0/500.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.1.0/600.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.1.0/700.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.1.0/800.css">
+<style>
+/* =========================================================
+   Game Over DXB — Homepage mockup
+   Brand: maroon #800000 (site primary) + logo red #E31B23 + ink
+   ========================================================= */
+:root{
+  --brand:#800000; --brand-600:#6A0000; --brand-50:#FBEFEF; --red:#E31B23; --red-soft:#FF6B70;
+  --ink:#0E0E11; --ink-2:#2B2C31; --mut:#6B6E76; --line:#E8E8EC; --bg:#F5F5F7; --card:#fff;
+  --green:#0A7D3B; --green-50:#E7F5EC;
+  --r-xl:28px; --r-lg:22px; --r-md:16px; --r-sm:12px;
+  --sh-1:0 1px 2px rgba(14,14,17,.04),0 4px 14px rgba(14,14,17,.05);
+  --sh-2:0 2px 6px rgba(14,14,17,.05),0 18px 40px rgba(14,14,17,.10);
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --hdr-h:80px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:150px;-webkit-text-size-adjust:100%}
+body{margin:0;font:15px/1.55 var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+h1,h2,h3,h4,p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.i{flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2.5px solid var(--red);outline-offset:2px;border-radius:8px}
+.container{width:100%;max-width:1320px;margin-inline:auto;padding-inline:24px}
+
+/* ---------- shared UI ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s,background-color .2s,box-shadow .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn--primary{background:var(--red);color:#fff;box-shadow:0 8px 20px rgba(227,27,35,.28)}
+.btn--primary:hover{background:#c8141b}
+.btn--dark{background:var(--ink);color:#fff}.btn--dark:hover{background:#000}
+.btn--light{background:#fff;color:var(--ink)}.btn--light:hover{background:#ffeaea}
+.btn--sm{height:42px;padding:0 18px;font-size:14px}
+.btn--block{width:100%}
+.iconbtn{width:42px;height:42px;border-radius:999px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);transition:.2s}
+.iconbtn:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+.link{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--brand)}
+.link .i{transition:transform .2s}.link:hover .i{transform:translateX(3px)}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#fff;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px}
+.eyebrow--sale{background:var(--brand-50);color:var(--brand)}
+.eyebrow--light{background:rgba(255,255,255,.14);color:#fff}
+.badge{display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:8px;font-size:12px;font-weight:800}
+.badge--sale{background:var(--red);color:#fff}
+.badge--new{background:var(--ink);color:#fff}
+.chip{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:700}
+.chip--sale{background:var(--brand-50);color:var(--brand)}
+.count{position:absolute;top:-4px;right:-6px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:var(--red);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;line-height:1;border:2px solid #fff}
+.pulse{width:8px;height:8px;border-radius:99px;background:var(--red);box-shadow:0 0 0 0 rgba(227,27,35,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(227,27,35,0)}100%{box-shadow:0 0 0 0 rgba(227,27,35,0)}}
+
+/* ---------- announcement ---------- */
+.announce{background:var(--ink);color:#d9d9de;font-size:13px}
+.announce__inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:38px}
+.announce__ticker{position:relative;flex:1;height:38px;overflow:hidden}
+.announce__ticker p{position:absolute;inset:0;display:flex;align-items:center;gap:8px;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s;white-space:nowrap}
+.announce__ticker p.is-active{opacity:1;transform:none}
+.announce__ticker b{color:#fff;background:var(--red);padding:1px 8px;border-radius:6px;letter-spacing:.03em}
+.announce__links{display:flex;align-items:center;gap:20px}
+.announce__links a:hover{color:#fff}
+.lang{display:inline-flex;align-items:center;gap:6px;color:#d9d9de}.lang:hover{color:#fff}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .25s}
+.hdr.is-stuck{box-shadow:0 10px 30px rgba(14,14,17,.08)}
+.hdr__main{display:flex;align-items:center;gap:22px;height:var(--hdr-h)}
+.hdr__burger{display:none;width:44px;height:44px;border-radius:12px;place-items:center}
+.hdr__logo{flex:none}
+.hdr__logo img{height:52px;width:auto}
+.hdr__loc{display:flex;align-items:center;gap:10px;text-align:left;line-height:1.2;white-space:nowrap}
+.hdr__loc-ic{width:38px;height:38px;border-radius:12px;background:var(--brand-50);color:var(--brand);display:grid;place-items:center}
+.hdr__loc small{display:block;font-size:12px;color:var(--mut)}
+.hdr__loc b{display:flex;align-items:center;gap:3px;font-size:14px}
+
+.search{position:relative;flex:1;min-width:0;display:flex;align-items:center;height:54px;background:#F1F1F4;border:1.5px solid transparent;border-radius:999px;padding:5px;transition:background-color .2s,border-color .2s,box-shadow .2s}
+.search:focus-within{background:#fff;border-color:var(--brand);box-shadow:0 0 0 5px rgba(128,0,0,.10)}
+.search__cat{position:relative;display:flex;align-items:center;height:100%;background:#fff;border-radius:999px;box-shadow:var(--sh-1)}
+.search__cat select{appearance:none;border:0;background:none;height:100%;padding:0 34px 0 18px;font-weight:700;font-size:14px;cursor:pointer;max-width:170px}
+.search__cat .i{position:absolute;right:12px;pointer-events:none;color:var(--mut)}
+.search__field{flex:1;display:flex;align-items:center;min-width:0}
+.search__field input{flex:1;min-width:0;border:0;background:none;outline:0;height:44px;padding:0 16px;font-size:15px}
+.search__field input::placeholder{color:#8a8d95}
+.search__field kbd{font:600 12px var(--font);color:var(--mut);border:1px solid #d6d6dc;border-radius:7px;padding:2px 8px;margin-right:8px;background:#fff}
+.search__go{width:44px;height:44px;border-radius:999px;background:var(--brand);color:#fff;display:grid;place-items:center;transition:background-color .2s}
+.search__go:hover{background:var(--brand-600)}
+.suggest{position:absolute;top:calc(100% + 10px);left:0;right:0;background:#fff;border-radius:var(--r-lg);box-shadow:var(--sh-2);padding:16px;z-index:60;border:1px solid var(--line)}
+.suggest__trend{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-bottom:12px}
+.suggest__trend span{font-size:12px;font-weight:700;color:var(--mut);margin-right:4px}
+.suggest__trend button{height:32px;padding:0 12px;border-radius:999px;background:var(--bg);font-size:13px;font-weight:600}
+.suggest__trend button:hover{background:var(--brand-50);color:var(--brand)}
+.suggest__list{display:grid;gap:4px;max-height:360px;overflow:auto}
+.suggest__list a{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:12px;padding:8px;border-radius:12px}
+.suggest__list a:hover,.suggest__list a.is-hl{background:var(--bg)}
+.suggest__list img{width:48px;height:48px;object-fit:contain;background:#fff;border-radius:10px;border:1px solid var(--line);mix-blend-mode:multiply}
+.suggest__list p{font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.suggest__list mark{background:none;color:var(--brand);font-weight:700}
+.suggest__list b{font-size:14px;white-space:nowrap}
+.suggest__empty{padding:10px;color:var(--mut);font-size:14px}
+
+.hdr__actions{display:flex;align-items:center;gap:8px}
+.hdr__act{display:flex;align-items:center;gap:10px;height:48px;padding:0 12px;border-radius:999px;line-height:1.15;white-space:nowrap}
+.hdr__act:hover{background:var(--bg)}
+.hdr__act small{display:block;font-size:12px;color:var(--mut)}.hdr__act b{font-size:14px}
+.hdr__icon{position:relative;width:48px;height:48px;border-radius:999px;display:grid;place-items:center}
+.hdr__icon:hover{background:var(--bg)}
+.hdr__icon .count{top:6px;right:4px}
+.hdr__cart{position:relative;display:flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 16px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:14px;transition:background-color .2s}
+.hdr__cart:hover{background:var(--brand)}
+.hdr__cart-n{min-width:22px;height:22px;border-radius:999px;background:var(--red);font-size:12px;display:grid;place-items:center;padding:0 6px}
+.hdr__cart.bump{animation:bump .45s}
+@keyframes bump{30%{transform:scale(1.08)}60%{transform:scale(.97)}}
+
+.rail{border-top:1px solid var(--line)}
+.rail__inner{display:flex;align-items:center;gap:6px;height:50px}
+.rail__all{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 16px;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;font-size:14px;flex:none;margin-right:8px}
+.rail__all:hover,.rail__all[aria-expanded=true]{background:var(--brand-600)}
+.menu{display:flex;align-items:center;gap:4px;flex:none}
+.menu li{flex:none}
+.menu a{white-space:nowrap;position:relative;display:flex;align-items:center;height:50px;padding:0 12px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;color:var(--ink)}
+.menu a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--brand);transform:scaleX(0);transition:transform .25s}
+.menu a:hover{color:var(--brand)}
+.menu a:hover::after,.menu a.is-current::after{transform:scaleX(1)}
+.menu a.is-current{color:var(--brand)}
+.rail__space{flex:1}
+.rail__sep{width:1px;height:22px;background:var(--line);flex:none;margin:0 8px}
+.rail__links{flex:1;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
+.rail__links::-webkit-scrollbar{display:none}
+.rail__links a{position:relative;flex:none;padding:0 12px;height:36px;display:flex;align-items:center;border-radius:999px;font-size:14px;font-weight:600;color:var(--ink-2)}
+.rail__links a:hover{background:var(--bg);color:var(--brand)}
+.rail__deal{flex:none;display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;color:var(--red);padding-left:12px}
+
+.mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 30px 40px rgba(14,14,17,.10)}
+.mega__inner{display:grid;grid-template-columns:1fr 320px;gap:32px;padding-top:28px;padding-bottom:32px}
+.mega__cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mega h4{font-size:13px;color:var(--mut);margin-bottom:10px;font-weight:700}
+.mega__cols a{display:block;padding:7px 0;font-weight:600;font-size:15px}
+.mega__cols a:hover{color:var(--brand)}
+.mega__promo{position:relative;background:var(--brand-50);border-radius:var(--r-lg);padding:20px;display:flex;flex-direction:column;gap:4px}
+.mega__promo img{height:150px;object-fit:contain;margin:0 auto 8px}
+.mega__promo .badge{position:absolute;top:16px;left:16px}
+.mega__promo b{font-size:16px}.mega__promo span{font-size:14px;color:var(--brand);font-weight:700}
+.mega__promo s{color:var(--mut);font-weight:500}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-rows:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;margin-top:22px;height:520px}
+.hero__main{grid-row:1/3;position:relative;border-radius:var(--r-xl);overflow:hidden;background:#111;isolation:isolate}
+.slides,.slide{position:absolute;inset:0}
+.slide{opacity:0;visibility:hidden;transition:opacity .7s ease,visibility .7s}
+.slide.is-active{opacity:1;visibility:visible}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s ease}
+.slide.is-active img{transform:scale(1)}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,12,.88) 0%,rgba(10,10,12,.62) 42%,rgba(10,10,12,.05) 78%),linear-gradient(0deg,rgba(10,10,12,.45),rgba(10,10,12,0) 40%)}
+.slide__copy{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px;max-width:560px;padding:56px 48px 80px;color:#fff}
+.slide__copy h1,.slide__copy h2{font-size:clamp(34px,4.2vw,56px);line-height:1.02;font-weight:800;letter-spacing:-.035em}
+.slide__copy em{font-style:normal;color:var(--red-soft)}
+.slide__copy p{font-size:17px;color:rgba(255,255,255,.82);max-width:40ch}
+.slide__cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+.code{display:inline-flex;align-items:center;gap:8px;height:50px;padding:0 18px;border-radius:999px;border:1.5px dashed rgba(255,255,255,.55);color:#fff;font-weight:800;letter-spacing:.06em;transition:.2s}
+.code:hover{background:rgba(255,255,255,.12);border-style:solid}
+.stories{position:absolute;z-index:2;left:48px;right:48px;bottom:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.story{display:flex;flex-direction:column;gap:8px;text-align:left;color:rgba(255,255,255,.65);font-size:13px;font-weight:600;padding-top:6px}
+.story.is-active,.story:hover{color:#fff}
+.story__bar{display:block;height:3px;border-radius:9px;background:rgba(255,255,255,.28);overflow:hidden}
+.story__bar i{display:block;height:100%;width:0;background:#fff;border-radius:9px}
+.story.is-done .story__bar i{width:100%}
+.story.is-active .story__bar i{animation:fill var(--dur,6s) linear forwards}
+.hero__main.is-paused .story.is-active .story__bar i{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+
+.hero__deal{position:relative;border-radius:var(--r-xl);background:radial-gradient(120% 90% at 70% 60%,#F4E9E9 0%,#fff 62%);border:1px solid var(--line);padding:20px 22px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:6px 10px;overflow:hidden;transition:box-shadow .25s,transform .25s}
+.hero__deal:hover{box-shadow:var(--sh-2);transform:translateY(-2px)}
+.hero__deal-top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.timer{display:flex;align-items:center;gap:3px;font-variant-numeric:tabular-nums}
+.timer b{min-width:32px;height:30px;display:grid;place-items:center;background:var(--ink);color:#fff;border-radius:8px;font-size:14px;font-weight:800}
+.timer i{font-style:normal;font-weight:800;color:var(--mut)}
+.hero__deal img{grid-column:2;grid-row:2;align-self:center;width:100%;max-height:150px;object-fit:contain;filter:drop-shadow(0 16px 18px rgba(14,14,17,.22));transition:transform .4s}
+.hero__deal:hover img{transform:scale(1.05) rotate(-2deg)}
+.hero__deal-info{grid-column:1;grid-row:2;align-self:end;display:flex;flex-direction:column;gap:6px}
+.hero__deal h3{font-size:19px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hero__deal p{font-size:13px;color:var(--mut)}
+.hero__promo{position:relative;border-radius:var(--r-xl);background:radial-gradient(90% 120% at 90% 100%,#B3121A 0%,var(--brand) 45%,#4A0000 100%);color:#fff;padding:22px 24px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;overflow:hidden}
+.hero__promo h3{font-size:24px;line-height:1.1;font-weight:800;letter-spacing:-.02em;position:relative;z-index:1}
+.hero__promo .eyebrow,.hero__promo .btn{position:relative;z-index:1}
+.hero__promo-img{position:absolute;right:-22px;bottom:-10px;width:58%;max-width:280px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.4));transform:rotate(-6deg);transition:transform .4s}
+.hero__promo:hover .hero__promo-img{transform:rotate(-3deg) translateY(-4px)}
+
+/* ---------- perks ---------- */
+.perks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:18px}
+.perks>div{display:flex;align-items:center;gap:14px;padding:16px 20px;background:#fff;border:1px solid var(--line);margin-left:-1px}
+.perks>div:first-child{border-radius:var(--r-md) 0 0 var(--r-md);margin-left:0}
+.perks>div:last-child{border-radius:0 var(--r-md) var(--r-md) 0}
+.perks .i{width:42px;height:42px;padding:10px;border-radius:12px;background:var(--brand-50);color:var(--brand)}
+.perks b{display:block;font-size:14px}.perks span{font-size:13px;color:var(--mut)}
+
+/* ---------- sections ---------- */
+.section{margin-top:56px}
+.section__head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.section__head h2{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.025em}
+.section__title{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.section__tools{display:flex;align-items:center;gap:16px}
+.arrows{display:flex;gap:8px}
+
+/* categories bento */
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,210px);gap:16px}
+.cat{position:relative;border-radius:var(--r-lg);background:var(--tint,#eee);padding:20px 22px;overflow:hidden;display:flex;flex-direction:column;gap:2px;isolation:isolate;transition:transform .25s,box-shadow .25s}
+.cat:hover{transform:translateY(-3px);box-shadow:var(--sh-2)}
+.cat--0{grid-column:1/3;grid-row:1/3;padding:28px}
+.cat--more{grid-column:5;grid-row:1/3;background:var(--ink);color:#fff}
+.cat__name{font-size:18px;font-weight:800;letter-spacing:-.01em;position:relative;z-index:1;max-width:70%}
+.cat--0 .cat__name{font-size:30px;max-width:none}
+.cat__count{font-size:13px;color:var(--mut);font-weight:600;position:relative;z-index:1}
+.cat img{position:absolute;right:-6%;bottom:-6%;width:72%;max-height:78%;object-fit:contain;filter:drop-shadow(0 14px 16px rgba(14,14,17,.18));transition:transform .4s;z-index:0}
+.cat--0 img{width:82%;right:-4%;bottom:4%}
+.cat:hover img{transform:scale(1.06) translateY(-4px)}
+.cat__go{position:absolute;left:20px;bottom:18px;width:38px;height:38px;border-radius:999px;background:#fff;display:grid;place-items:center;box-shadow:var(--sh-1);z-index:1;transition:background-color .2s,color .2s}
+.cat:hover .cat__go{background:var(--ink);color:#fff}
+.cat--0 .cat__go{left:28px;bottom:28px;width:46px;height:46px}
+.cat--more ul{margin-top:14px;display:grid;gap:2px}
+.cat--more a{display:block;padding:7px 0;font-size:14px;font-weight:600;color:#d3d4d8;border-bottom:1px solid rgba(255,255,255,.08)}
+.cat--more a:hover{color:#fff;padding-left:4px;transition:.2s}
+
+/* product cards */
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 4*16px)/5);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 10px;margin:-4px -2px 0}
+.row::-webkit-scrollbar{display:none}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{position:relative;background:var(--card);border-radius:var(--r-lg);padding:10px;display:flex;flex-direction:column;scroll-snap-align:start;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:var(--sh-2);transform:translateY(-3px)}
+.card.is-hidden{display:none}
+.card__media{position:relative;aspect-ratio:1/1;border-radius:var(--r-md);background:#F4F4F6;display:grid;place-items:center;overflow:hidden}
+.card__media img{width:80%;height:80%;object-fit:contain;mix-blend-mode:multiply;transition:transform .45s}
+.card:hover .card__media img{transform:scale(1.06)}
+.card__badges{position:absolute;top:10px;left:10px;display:flex;gap:6px}
+.card__wish{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:999px;background:#fff;display:grid;place-items:center;color:var(--ink-2);box-shadow:var(--sh-1);transition:transform .2s,color .2s}
+.card__wish:hover{transform:scale(1.08)}
+.card__wish[aria-pressed=true]{color:var(--red)}
+.card__wish[aria-pressed=true] svg{fill:currentColor}
+.card__add{position:absolute;left:10px;right:10px;bottom:10px;height:42px;border-radius:12px;background:var(--ink);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px;opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s,background-color .2s}
+.card:hover .card__add,.card__add:focus-visible{opacity:1;transform:none}
+.card__add:hover{background:var(--brand)}
+.card__add.is-added{background:var(--green);opacity:1;transform:none}
+.card__body{display:flex;flex-direction:column;gap:5px;padding:12px 6px 6px;flex:1}
+.card__brand{font-size:12px;font-weight:700;color:var(--brand)}
+.card__title{font-size:14px;line-height:1.4;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.card__title a:hover{color:var(--brand)}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;margin-top:auto;padding-top:4px}
+.price__now{font-size:19px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.price__now small{font-size:11px;font-weight:700;margin-right:3px}
+.price__was{font-size:13px;color:#8b8e95}
+.price--lg .price__now{font-size:24px}
+.price--lg{align-items:center}
+.save{align-self:flex-start;font-size:12px;font-weight:800;color:var(--green);background:var(--green-50);padding:3px 8px;border-radius:7px}
+.card--row{flex-direction:row;gap:14px;align-items:stretch}
+.card--row .card__media{width:132px;flex:none;aspect-ratio:1/1}
+.card--row .card__body{padding:6px 6px 6px 0}
+.card--row .card__add{left:auto;right:8px;bottom:8px;width:38px;height:38px;border-radius:999px;padding:0;opacity:1;transform:none}
+.card--row .card__add span{display:none}
+.card--row .card__wish{width:32px;height:32px}
+
+/* promo duo */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.duo__card{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:250px;border-radius:var(--r-xl);overflow:hidden;transition:box-shadow .25s,transform .25s}
+.duo__card:hover{box-shadow:var(--sh-2);transform:translateY(-3px)}
+.duo__card--rose{background:#F7E6E6}
+.duo__card--ink{background:var(--ink);color:#fff}
+.duo__card--ink .link{color:#fff}
+.duo__copy{padding:30px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
+.duo__copy h3{font-size:25px;line-height:1.12;font-weight:800;letter-spacing:-.02em}
+.duo__card img{width:100%;height:100%;object-fit:cover;clip-path:inset(14px 14px 14px 0 round 20px);transition:transform .5s}
+.duo__card:hover img{transform:scale(1.04)}
+
+/* segmented control */
+.seg{display:inline-flex;gap:4px;padding:4px;background:#E9E9EE;border-radius:999px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.seg button{flex:none;height:38px;padding:0 16px;border-radius:999px;font-weight:700;font-size:14px;color:var(--ink-2);transition:.2s}
+.seg button:hover{color:var(--ink)}
+.seg button.is-active{background:#fff;color:var(--ink);box-shadow:var(--sh-1)}
+
+/* spotlight */
+.spot{margin-top:64px;background:radial-gradient(60% 90% at 85% 50%,rgba(179,18,26,.55) 0%,rgba(128,0,0,.2) 40%,rgba(14,14,17,0) 70%),var(--ink);color:#fff;padding:72px 0;overflow:hidden}
+.spot__inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:40px;align-items:center}
+.spot__copy{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.spot__copy h2{font-size:clamp(32px,3.6vw,46px);line-height:1.04;font-weight:800;letter-spacing:-.035em}
+.spot__copy p{color:rgba(255,255,255,.72);font-size:16px;max-width:34ch}
+.spot__items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.spot__nav{display:none}
+.pod{position:relative;border-radius:var(--r-lg);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);padding:22px;display:flex;flex-direction:column;gap:6px;transition:transform .3s,border-color .3s,background-color .3s}
+.pod:hover{transform:translateY(-6px);border-color:rgba(255,107,112,.6);background:rgba(255,255,255,.09)}
+.pod .badge{position:absolute;top:16px;left:16px}
+.pod img{height:170px;width:100%;object-fit:contain;margin:18px 0 12px;filter:drop-shadow(0 22px 24px rgba(0,0,0,.55));transition:transform .4s}
+.pod:hover img{transform:scale(1.05)}
+.pod b{font-size:16px;line-height:1.25}
+.pod__price{font-size:15px;font-weight:800;color:var(--red-soft)}
+.pod__price s{color:rgba(255,255,255,.45);font-weight:500;margin-left:4px}
+
+/* brands marquee */
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee__track{display:flex;gap:14px;width:max-content;animation:marquee 32s linear infinite}
+.marquee:hover .marquee__track{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(calc(-50% - 7px))}}
+.brand{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:180px;height:100px;border-radius:var(--r-lg);background:#fff;border:1px solid var(--line);transition:border-color .2s,color .2s}
+.brand b{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.brand span{font-size:12px;color:var(--mut);font-weight:600}
+.brand:hover{border-color:var(--brand);color:var(--brand)}
+
+/* newsletter */
+.join{margin-top:64px}
+.join__card{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);border-radius:var(--r-xl);overflow:hidden;background:var(--ink)}
+.join__copy{background:radial-gradient(120% 140% at 0% 0%,#A3121A 0%,var(--brand) 40%,#560000 100%);color:#fff;padding:44px 48px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.join__copy h2{font-size:clamp(26px,2.8vw,36px);line-height:1.08;font-weight:800;letter-spacing:-.03em;max-width:20ch}
+.join__copy p{color:rgba(255,255,255,.8)}
+.join__copy small{color:rgba(255,255,255,.7);font-size:12px}.join__copy small a{text-decoration:underline}
+.join__form{display:flex;gap:8px;width:100%;max-width:520px;background:#fff;border-radius:999px;padding:5px}
+.join__form input{flex:1;min-width:0;border:0;outline:0;padding:0 18px;font-size:16px;color:var(--ink);background:none}
+.join__form .btn{height:46px}
+.join__apps{color:#fff;padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:14px;position:relative;overflow:hidden}
+.join__mark{width:96px;opacity:.95}
+.join__apps p{font-size:20px;font-weight:800;letter-spacing:-.01em}
+.apps{display:flex;flex-wrap:wrap;gap:10px}
+.app{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 18px;border-radius:14px;background:#fff;color:var(--ink);font-weight:800;font-size:16px;line-height:1.05;transition:transform .2s}
+.app:hover{transform:translateY(-2px)}
+.app small{display:block;font-size:11px;font-weight:600;color:var(--mut)}
+
+/* footer */
+.ftr{margin-top:64px;background:var(--ink);color:#b4b5bb;font-size:14px;border-radius:var(--r-xl) var(--r-xl) 0 0;overflow:hidden;position:relative;padding-top:28px}
+.ftr::before{content:"";position:absolute;inset:0 0 auto;height:520px;background:radial-gradient(55% 80% at 50% 0%,rgba(179,18,26,.32),rgba(14,14,17,0) 70%);pointer-events:none}
+.ftr .container{position:relative}
+.ftr h4{color:#fff;font-size:15px;font-weight:700;margin:0 0 16px}
+.fbrand{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:32px;background:#fff;color:var(--ink);border-radius:var(--r-xl);padding:26px 32px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.fbrand__logo img{height:96px;width:auto;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.fbrand__logo:hover img{transform:scale(1.05) rotate(-2deg)}
+.fbrand__text{padding-left:32px;border-left:1px solid var(--line)}
+.fbrand__text h2{font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.025em}
+.fbrand__text p{margin-top:8px;color:var(--mut);font-size:15px;max-width:56ch}
+.fbrand__social{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.fbrand__social>span{font-size:12px;font-weight:700;color:var(--mut)}
+.social{display:flex;flex-wrap:wrap;gap:8px}
+.social a{width:42px;height:42px;border-radius:999px;background:var(--ink);color:#fff;display:grid;place-items:center;transition:background-color .25s,transform .25s}
+.social a:hover{background:var(--red);transform:translateY(-3px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,2.5fr) minmax(0,1.1fr);gap:48px;padding:52px 0 44px}
+.fcontact{display:grid;gap:16px}
+.fcontact li{display:flex;align-items:flex-start;gap:12px;color:#e4e5e8;font-weight:600;line-height:1.35}
+.fcontact small{display:block;font-size:12px;font-weight:500;color:#8d8f96;margin-bottom:2px}
+.fcontact__ic{width:38px;height:38px;flex:none;border-radius:12px;background:rgba(227,27,35,.14);color:var(--red-soft);display:grid;place-items:center}
+.ftr__links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ftr__links summary{list-style:none;color:#fff;font-weight:700;font-size:15px;margin-bottom:16px;pointer-events:none}
+.ftr__links summary::-webkit-details-marker{display:none}
+.ftr__links ul{display:grid;gap:11px}
+.ftr__links a{display:inline-flex;align-items:center;gap:0;transition:color .25s,gap .25s}
+.ftr__links a::before{content:"";width:0;height:2px;border-radius:2px;background:var(--red);transition:width .25s}
+.ftr__links a:hover{color:#fff;gap:8px}
+.ftr__links a:hover::before{width:10px}
+.fcol--side{display:flex;flex-direction:column;gap:26px}
+.ftr__langs{display:flex;flex-wrap:wrap;gap:6px}
+.ftr__langs button{height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:#d3d4d8;font-size:13px;font-weight:600;transition:.25s}
+.ftr__langs button:hover{border-color:#fff;color:#fff}
+.ftr__langs .is-active{background:#fff;border-color:#fff;color:var(--ink)}
+.pay{display:flex;flex-wrap:wrap;gap:8px}
+.pay span{height:32px;padding:0 12px;border-radius:8px;background:#fff;color:var(--ink);font-weight:800;font-size:12px;display:grid;place-items:center}
+.ftr__secure{display:flex;align-items:center;gap:8px;color:#6be39a;font-weight:600;font-size:13px;margin-top:14px}
+.ftr__bottom{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;border-top:1px solid #23232a;padding:20px 0;font-size:13px;color:#8d8f96}
+.ftr__copy{display:flex;align-items:center;gap:12px}
+.ftr__copy img{height:36px;width:auto}
+.ftr__bottom nav{display:flex;gap:22px;flex-wrap:wrap}
+.ftr__bottom nav a:hover{color:#fff}
+.totop{justify-self:end;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#fff;font-size:13px;font-weight:600}
+
+/* tab bar, drawers, toast */
+.tabbar{display:none}
+.scrim{position:fixed;inset:0;background:rgba(14,14,17,.5);backdrop-filter:blur(2px);z-index:90;opacity:0;transition:opacity .3s}
+.scrim.is-open{opacity:1}
+.drawer{position:fixed;top:0;bottom:0;width:min(420px,92vw);background:#fff;z-index:100;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.drawer--right{right:0;transform:translateX(100%);border-radius:24px 0 0 24px}
+.drawer--left{left:0;transform:translateX(-100%);border-radius:0 24px 24px 0}
+.drawer.is-open{transform:none}
+.drawer__head{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid var(--line)}
+.drawer__head h2{font-size:20px;font-weight:800;display:flex;align-items:center;gap:8px}
+.drawer__head h2 span{font-size:13px;background:var(--bg);border-radius:999px;padding:2px 10px}
+.drawer__body{flex:1;overflow:auto;padding:16px 22px}
+.drawer__foot{border-top:1px solid var(--line);padding:18px 22px 22px;display:grid;gap:10px}
+.drawer__row{display:flex;justify-content:space-between;align-items:center;font-size:16px}
+.drawer__row b{font-size:20px}
+.drawer__row--muted{font-size:13px;color:var(--mut)}
+.empty{display:grid;justify-items:center;text-align:center;gap:6px;padding:60px 10px;color:var(--mut)}
+.empty p{font-size:17px;font-weight:700;color:var(--ink)}
+.line{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:64px;object-fit:contain;background:var(--bg);border-radius:12px;mix-blend-mode:multiply}
+.line p{font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.line__row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;height:34px}
+.qty button{width:32px;height:32px;display:grid;place-items:center}
+.qty span{min-width:22px;text-align:center;font-weight:700;font-size:14px}
+.drawer__deal{display:flex;align-items:center;gap:10px;padding:14px 16px;border-radius:14px;background:var(--brand-50);color:var(--brand);font-weight:800;margin-bottom:8px}
+.drawer__label{font-size:12px;font-weight:700;color:var(--mut);margin:18px 0 6px}
+.drawer__link{display:flex;justify-content:space-between;align-items:center;padding:13px 0;font-weight:600;border-bottom:1px solid var(--line)}
+.drawer__link.is-current{color:var(--brand);font-weight:800}
+.drawer__langs{display:flex;gap:8px;margin-top:20px}
+.drawer__langs button{flex:1;height:40px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:14px}
+.drawer__langs .is-active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:120;opacity:0;pointer-events:none;transition:.3s;display:flex;align-items:center;gap:8px;box-shadow:var(--sh-2)}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+.toast .i{color:#6be39a}
+
+
+/* phone menu drawer */
+.mnav{height:100vh;height:100dvh;width:min(360px,88vw);overflow:hidden}
+.mnav__head{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 12px 20px;flex:none}
+.mnav__logo{height:40px!important;width:auto!important}
+.mnav__close{width:40px;height:40px;border-radius:999px;background:var(--bg);display:grid;place-items:center}
+.mnav__close:hover{background:var(--ink);color:#fff}
+.mnav__body{flex:1;min-height:0;overflow-y:auto;padding:0 16px 12px;display:flex;flex-direction:column;gap:14px;scrollbar-width:none}
+.mnav__body>*{flex:none}
+.mnav__quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mnav__quick a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:64px;border-radius:14px;background:var(--bg);font-size:12px;font-weight:700}
+.mnav__quick a.is-deal{background:var(--brand-50);color:var(--brand)}
+.mnav__menu{display:grid;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.mnav__menu a{display:flex;align-items:center;height:44px;padding:0 16px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;border-top:1px solid var(--line)}
+.mnav__menu a:first-child{border-top:0}
+.mnav__menu a.is-current{color:var(--brand);box-shadow:inset 3px 0 0 var(--brand)}
+.mnav__label{font-size:12px;font-weight:700;color:var(--mut);margin-bottom:-6px}
+.mnav__cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.mnav__cats a{display:flex;align-items:center;min-height:38px;padding:6px 12px;border-radius:10px;background:var(--bg);font-size:13px;font-weight:600;line-height:1.2}
+.mnav__cats a:hover,.mnav__menu a:hover{color:var(--brand)}
+.mnav__foot{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.mnav__langs{display:inline-flex;padding:3px;background:var(--bg);border-radius:999px}
+.mnav__langs button{height:32px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:700;color:var(--mut)}
+.mnav__langs .is-active{background:#fff;color:var(--ink);box-shadow:var(--sh-1)}
+@media (max-height:720px){
+  .mnav__head{padding-top:10px;padding-bottom:8px}.mnav__logo{height:34px!important}
+  .mnav__body{gap:10px}
+  .mnav__quick a{height:50px;flex-direction:row;gap:6px}
+  .mnav__menu a{height:38px}
+  .mnav__cats a{min-height:32px;padding:4px 10px;font-size:12.5px}
+  .mnav__foot{padding-top:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+}
+.mnav__help{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--ink-2)}
+
+
+/* ---------- smooth scrolling (Lenis) ---------- */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* ---------- hover motion ---------- */
+:root{--ease:cubic-bezier(.22,.8,.24,1)}
+.btn,.code,.hdr__cart,.rail__all,.totop,.app,.search__go{position:relative;overflow:hidden;isolation:isolate}
+.card__add{overflow:hidden;isolation:isolate}
+.btn::before,.code::before,.card__add::before,.hdr__cart::before,.rail__all::before,.totop::before,.app::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--slide,var(--brand));transform:translateX(-101%);transition:transform .5s var(--ease)}
+.btn:hover::before,.code:hover::before,.card__add:hover::before,.hdr__cart:hover::before,.rail__all:hover::before,.totop:hover::before,.app:hover::before{transform:translateX(0)}
+.btn--primary{--slide:var(--brand)}.btn--primary:hover{background:var(--red);box-shadow:0 10px 26px rgba(128,0,0,.35)}
+.btn--dark{--slide:var(--brand)}.btn--dark:hover{background:var(--ink)}
+.btn--light{--slide:var(--ink)}.btn--light:hover{background:#fff;color:#fff}
+.code{--slide:rgba(255,255,255,.16)}.code:hover{background:transparent}
+.card__add{--slide:var(--brand)}.card__add:hover{background:var(--ink)}
+.hdr__cart{--slide:var(--brand)}.hdr__cart:hover{background:var(--ink)}
+.rail__all{--slide:var(--ink)}.rail__all:hover{background:var(--brand)}
+.totop{--slide:var(--red)}.totop:hover{background:rgba(255,255,255,.06);border-color:var(--red)}
+.app{--slide:var(--ink)}.app:hover{color:#fff}.app:hover small{color:#b4b5bb}
+.btn,.code,.app,.totop,.hdr__cart,.rail__all,.card__add{transition:color .35s var(--ease),box-shadow .35s var(--ease),transform .2s,border-color .35s}
+.btn .i,.link .i,.totop .i{transition:transform .35s var(--ease)}
+.btn:hover .i,.link:hover .i{transform:translateX(4px)}
+.totop:hover .i{transform:translateY(-3px)}
+.search__go .i{transition:transform .35s var(--ease)}
+.search__go:hover .i{transform:scale(1.12) rotate(-8deg)}
+.iconbtn,.hdr__icon,.card__wish,.mnav__close{transition:transform .3s var(--ease),background-color .3s,color .3s,border-color .3s}
+.iconbtn:hover,.hdr__icon:hover{transform:translateY(-2px)}
+.card__wish:hover{transform:scale(1.12)}
+.tab:hover,.seg button:hover{transform:none}
+
+/* product image hover */
+.card__media::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,0) 35%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 65%);transform:translateX(-120%);transition:transform .9s var(--ease);pointer-events:none}
+.card:hover .card__media::after{transform:translateX(120%)}
+.card__media img{transition:transform .6s var(--ease)}
+.card:hover .card__media img{transform:scale(1.07) translateY(-4px)}
+.card{transition:box-shadow .4s var(--ease),transform .4s var(--ease)}
+.pod img,.cat img,.hero__deal img{transition:transform .6s var(--ease)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1240px){
+  .hdr__loc{display:none}
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .row{grid-auto-columns:calc((100% - 3*16px)/4)}
+}
+@media (max-width:1024px){
+  .hdr__act--acc span{display:none}
+  .hdr__cart-t{display:none}
+  .search__cat select{max-width:120px}
+  .rail__deal{display:none}
+  .rail__sep,.rail__links{display:none}
+  .hero{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:440px 230px;height:auto}
+  .hero__main{grid-column:1/-1;grid-row:1}
+  .perks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .perks>div{border-radius:var(--r-md)!important;margin:0}
+  .cats{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:190px 190px minmax(190px,auto)}
+  .cat--0{grid-column:1/3;grid-row:1/3}
+  .cat--more{grid-column:auto;grid-row:auto}
+  .cat--more ul{grid-template-columns:1fr 1fr;column-gap:14px;margin-top:6px}
+  .cat--more a{padding:4px 0;font-size:13px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .row{grid-auto-columns:calc((100% - 2*16px)/3.2)}
+  .list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .duo__card{height:220px}
+  .spot__inner{grid-template-columns:minmax(0,1fr)}
+  .join__card{grid-template-columns:minmax(0,1fr)}
+  .fbrand{grid-template-columns:auto minmax(0,1fr);gap:24px}
+  .fbrand__social{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
+  .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+  .ftr__links{grid-column:1/-1;grid-row:1}
+  .mega__inner{grid-template-columns:1fr}
+  .mega__promo{display:none}
+}
+@media (max-width:760px){
+  :root{--hdr-h:auto}
+  body{padding-bottom:74px;font-size:14px}
+  .container{padding-inline:16px}
+  .announce__links{display:none}
+  .announce__inner{height:34px}.announce__ticker{height:34px}
+  .announce__ticker p{justify-content:center;font-size:12px}
+  .hdr__main{display:grid;grid-template-columns:auto auto 1fr auto;grid-template-areas:"burger logo . actions" "search search search search";gap:10px 8px;padding-top:10px;padding-bottom:12px}
+  .hdr__burger{display:grid;grid-area:burger}
+  .hdr__logo{grid-area:logo}.hdr__logo img{height:42px}
+  .hdr__actions{grid-area:actions}
+  .hdr__act--acc{display:none}
+  .hdr__cart{height:44px;padding:0 14px}
+  .search{grid-area:search;height:50px}
+  .search__cat,.search__field kbd{display:none}
+  .rail__all{display:none}
+  .rail__space{display:none}
+  .menu{flex:1;max-width:400px;display:flex;justify-content:space-between;gap:0;overflow:visible;margin:0;padding:0}
+  .menu a{height:46px;font-size:12.5px;letter-spacing:0;padding:0 4px}
+  .menu a::after{left:4px;right:4px}
+  .rail__inner{height:46px}
+  .rail__links{margin-inline:-16px;padding-inline:12px}
+  .rail__links a{background:var(--bg);margin-right:6px;height:34px;font-size:13px}
+  .hero{margin-top:14px;gap:12px;grid-template-columns:minmax(0,1fr);grid-template-rows:auto}
+  .hero__main{height:460px;border-radius:var(--r-lg)}
+  .slide::after{background:linear-gradient(0deg,rgba(10,10,12,.92) 0%,rgba(10,10,12,.65) 48%,rgba(10,10,12,.1) 80%)}
+  .slide__copy{justify-content:flex-end;padding:24px 22px 64px;gap:12px}
+  .slide__copy p{font-size:15px}
+  .btn{height:46px;padding:0 20px}.code{height:46px}
+  .stories{left:22px;right:22px;bottom:20px;gap:8px}
+  .story__t{display:none}
+  .hero__deal,.hero__promo{grid-column:auto;grid-row:auto;border-radius:var(--r-lg)}
+  .hero__deal{min-height:210px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+  .hero__deal h3{font-size:17px}
+  .timer b{min-width:28px;height:28px;font-size:13px}
+  .hero__promo{min-height:180px}
+  .perks{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:12px}
+  .perks>div{padding:12px;gap:10px}.perks .i{width:36px;height:36px;padding:8px}
+  .perks span{display:none}
+  .section{margin-top:40px}
+  .section__head{margin-bottom:14px}
+  .section__head h2{font-size:22px}
+  .arrows{display:none}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;grid-auto-rows:minmax(170px,auto);gap:12px}
+  .cat{padding:16px}
+  .cat img{width:62%;max-height:58%;right:-4%;bottom:-4%}
+  .cat--0 img{width:70%;max-height:80%}
+  .cat__name{max-width:100%}
+  .cat--0{grid-column:1/-1;grid-row:auto;height:220px}
+  .cat--more{grid-column:1/-1;height:auto}
+  .cat--more ul{grid-template-columns:1fr 1fr}
+  .cat__name{font-size:16px}.cat--0 .cat__name{font-size:24px}
+  .cat__go{width:34px;height:34px;left:16px;bottom:14px}
+  .row{grid-auto-columns:calc((100% - 12px)/2.1);gap:12px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .list{grid-template-columns:minmax(0,1fr);gap:12px}
+  .card{padding:8px;border-radius:var(--r-md)}
+  .card__media{border-radius:12px}
+  .card__add{left:auto;right:8px;bottom:8px;width:38px;height:38px;border-radius:999px;opacity:1;transform:none}
+  .card__add span{display:none}
+  .card__wish{width:32px;height:32px}
+  .price__now{font-size:17px}
+  .card--row .card__media{width:112px}
+  .card--row .card__add{width:32px;height:32px;right:6px;bottom:6px}
+  .duo{grid-template-columns:minmax(0,1fr);gap:12px}
+  .duo__card{height:190px;border-radius:var(--r-lg)}
+  .duo__copy{padding:20px}.duo__copy h3{font-size:19px}
+  .spot{padding:48px 0;margin-top:44px}
+  .spot__items{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px;scrollbar-width:none}
+  .pod{scroll-snap-align:start}
+  .spot__nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:20px}
+  .spot__arrow{width:44px;height:44px;border-radius:999px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;transition:background-color .25s,opacity .25s}
+  .spot__arrow:active{background:var(--red)}
+  .spot__arrow:disabled{opacity:.35}
+  .spot__dots{display:flex;gap:8px}
+  .spot__dots button{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.3);transition:width .3s,background-color .3s}
+  .spot__dots button.is-active{width:26px;background:var(--red)}
+  .brand{min-width:140px;height:84px}.brand b{font-size:20px}
+  .join{margin-top:44px}
+  .join__copy,.join__apps{padding:28px 22px}
+  .join__form{flex-direction:column;background:none;padding:0;gap:10px}
+  .join__form input{height:50px;background:#fff;border-radius:999px}
+  .ftr{margin-top:44px;border-radius:var(--r-lg) var(--r-lg) 0 0}
+  .ftr{padding-top:16px}
+  .fbrand{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:24px 20px;gap:16px;border-radius:var(--r-lg)}
+  .fbrand__logo img{height:80px}
+  .fbrand__text{padding:0;border:0}
+  .fbrand__text h2{font-size:22px}.fbrand__text p{font-size:14px}
+  .fbrand__social{flex-direction:column;align-items:center;width:100%}
+  .fgrid{grid-template-columns:minmax(0,1fr);gap:30px;padding:36px 0 28px}
+  .ftr__links{grid-row:auto}
+  .ftr__bottom{grid-template-columns:minmax(0,1fr);justify-items:start;padding-bottom:22px}
+  .totop{justify-self:start}
+  .ftr__links{grid-template-columns:minmax(0,1fr);gap:0}
+  .ftr__links details{border-bottom:1px solid #23232a}
+  .ftr__links summary{pointer-events:auto;cursor:pointer;margin:0;padding:16px 0;display:flex;justify-content:space-between}
+  .ftr__links summary::after{content:"+";font-size:20px;line-height:1;color:#8d8f96}
+  .ftr__links details[open] summary::after{content:"–"}
+  .ftr__links ul{padding-bottom:16px}
+  .tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:80;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .tabbar>*{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 10px;font-size:11px;font-weight:600;color:var(--mut)}
+  .tabbar .is-active{color:var(--brand)}
+  .tabbar .count{top:4px;right:calc(50% - 20px)}
+  .toast{bottom:90px}
+}
+@media (hover:none){
+  .card__add{opacity:1;transform:none;left:auto;right:8px;bottom:8px;width:38px;height:38px;border-radius:999px}
+  .card__add span{display:none}
+}
+@media (max-width:350px){
+  .menu a{font-size:11.5px;padding:0 2px}
+  .menu a::after{left:2px;right:2px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+</style>
+</head>
+<body>
+<script src="images-1.js"></script><script src="images-2.js"></script>
+
+
+<div class="announce" role="region" aria-label="Announcements">
+  <div class="container announce__inner">
+    <div class="announce__ticker" data-ticker>
+      <p class="is-active"><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7z"/></svg> Black Friday is live — up to 70% off with code <b>BFRIDAY70</b></p>
+      <p><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.5"/></svg> All computer discount — save 30% on laptops &amp; desktops</p>
+      <p><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg> Join our newsletter and learn how to get 30% off all products</p>
+    </div>
+    <nav class="announce__links" aria-label="Help">
+      <a href="#">FAQs</a><a href="#">Contact us</a><a href="#">Blog</a>
+      <button class="lang" type="button" data-lang><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg><span>English</span><svg class="i" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    </nav>
+  </div>
+</div>
+
+<header class="hdr" data-header>
+  <div class="container hdr__main">
+    <button class="hdr__burger" type="button" aria-label="Open menu" data-drawer-open="menu"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+
+    <a class="hdr__logo" href="#" aria-label="Game Over DXB — home">
+      <img src="" data-img="0" alt="Game Over" width="58" height="55">
+    </a>
+
+    <button class="hdr__loc" type="button">
+      <span class="hdr__loc-ic"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+      <span><small>Deliver to</small><b>Dubai, UAE <svg class="i" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></b></span>
+    </button>
+
+    <form class="search" role="search" data-search onsubmit="return false">
+      <label class="search__cat">
+        <span class="sr">Category</span>
+        <select>
+          <option>All</option>
+          <option>Computers</option><option>Laptop Computers</option><option>Desktop Computers</option><option>Computer Tablets</option><option>Computer Accessories</option><option>PC Gaming</option><option>Electronics</option><option>Videogames</option><option>Toys</option>        </select>
+        <svg class="i" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>      </label>
+      <label class="search__field">
+        <span class="sr">Search products</span>
+        <input type="search" placeholder="What are you looking for?" autocomplete="off" data-search-input>
+        <kbd>/</kbd>
+      </label>
+      <button class="search__go" type="submit" aria-label="Search"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <div class="suggest" data-suggest hidden>
+        <div class="suggest__trend">
+          <span>Trending</span>
+          <button type="button" data-q="ROG Ally">ROG Ally</button>
+          <button type="button" data-q="RTX 4070">RTX 4070</button>
+          <button type="button" data-q="Legion">Legion</button>
+          <button type="button" data-q="Gaming Mouse">Gaming mouse</button>
+          <button type="button" data-q="OLED">OLED</button>
+        </div>
+        <ul class="suggest__list" data-suggest-list data-lenis-prevent></ul>
+      </div>
+    </form>
+
+    <div class="hdr__actions">
+      <a class="hdr__act hdr__act--acc" href="#">
+        <svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.6-4 4.6-6 8-6s6.4 2 8 6"/></svg><span><small>Hello, sign in</small><b>Account</b></span>
+      </a>
+      <a class="hdr__icon" href="#" aria-label="Wishlist">
+        <svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg><span class="count" data-wish-count>0</span>
+      </a>
+      <button class="hdr__cart" type="button" data-drawer-open="cart" aria-label="Open cart">
+        <svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>        <span class="hdr__cart-n" data-cart-count>0</span>
+        <span class="hdr__cart-t" data-cart-total>AED 0</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="rail" aria-label="Categories">
+    <div class="container rail__inner">
+      <button class="rail__all" type="button" data-mega-toggle aria-expanded="false"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>All categories</button>
+      <ul class="menu" aria-label="Main menu">
+                  <li><a href="#" class="is-current" aria-current="page">Home</a></li>
+                  <li><a href="#">About us</a></li>
+                  <li><a href="#">Contact us</a></li>
+                  <li><a href="#">Blog</a></li>
+                  <li><a href="#">Shop</a></li>
+              </ul>
+      <span class="rail__space"></span>
+      <a class="rail__deal" href="#deals"><span class="pulse"></span>Black Friday deals</a>
+    </div>
+  </nav>
+
+  <div class="mega" data-mega hidden>
+    <div class="container mega__inner">
+      <div class="mega__cols">
+        <div>
+          <h4>Computers</h4>
+          <a href="#">Laptop Computers</a><a href="#">Desktop Computers</a><a href="#">All-in-One Desktops</a><a href="#">Desktop Computer Towers</a><a href="#">Computer Tablets</a>
+        </div>
+        <div>
+          <h4>Gaming</h4>
+          <a href="#">PC Gaming Accessories</a><a href="#">PC Gaming Mice</a><a href="#">Videogames</a><a href="#">Handhelds &amp; consoles</a>
+        </div>
+        <div>
+          <h4>More</h4>
+          <a href="#">Computer Accessories</a><a href="#">USB Hubs</a><a href="#">Electronics</a><a href="#">Toys</a><a href="#">Accessories</a>
+        </div>
+      </div>
+      <a class="mega__promo" href="#">
+        <img src="" data-img="1" alt="">
+        <span class="badge badge--sale">-35%</span>
+        <b>Acer Predator Helios Neo 16</b>
+        <span>Now AED 4,328 <s>6,699</s></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO: bento of a story-style carousel + deal of the day + coupon -->
+  <section class="hero container" aria-label="Featured">
+    <div class="hero__main" data-slider>
+      <div class="slides">
+        <article class="slide is-active">
+          <img src="" data-img="2" alt="Gaming laptop with a controller">
+          <div class="slide__copy">
+            <span class="eyebrow"><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7z"/></svg> Black Friday</span>
+            <h1>Up to <em>70% off</em> gaming gear</h1>
+            <p>Laptops, handhelds and accessories at their lowest prices of the year.</p>
+            <div class="slide__cta">
+              <a class="btn btn--primary" href="#deals">Start shopping <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <button class="code" type="button" data-copy="BFRIDAY70"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>BFRIDAY70</button>
+            </div>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="" data-img="3" alt="New laptop on a desk">
+          <div class="slide__copy">
+            <span class="eyebrow">Just landed</span>
+            <h2>New generation laptops</h2>
+            <p>Gaming, creator and business laptops from ASUS, Lenovo, HP, MSI and Acer.</p>
+            <div class="slide__cta"><a class="btn btn--primary" href="#arrivals">Shop new in <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="" data-img="4" alt="Laptops on a purple surface">
+          <div class="slide__copy">
+            <span class="eyebrow">Save 30%</span>
+            <h2>All computer discount</h2>
+            <p>Big sale on laptops, desktops and everything for your setup.</p>
+            <div class="slide__cta"><a class="btn btn--primary" href="#popular">View more <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </div>
+        </article>
+      </div>
+      <div class="stories" role="tablist" aria-label="Choose a banner">
+        <button class="story is-active" role="tab" aria-selected="true"><span class="story__bar"><i></i></span><span class="story__t">Black Friday</span></button>
+        <button class="story" role="tab" aria-selected="false"><span class="story__bar"><i></i></span><span class="story__t">New laptops</span></button>
+        <button class="story" role="tab" aria-selected="false"><span class="story__bar"><i></i></span><span class="story__t">30% off computers</span></button>
+      </div>
+    </div>
+
+        <a class="hero__deal" href="#">
+      <div class="hero__deal-top">
+        <span class="eyebrow eyebrow--sale"><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Deal of the day</span>
+        <div class="timer" data-countdown aria-label="Time left today"><b data-h>00</b><i>:</i><b data-m>00</b><i>:</i><b data-s>00</b></div>
+      </div>
+      <img src="" data-img="5" alt="ASUS ROG Ally X 2024">
+      <div class="hero__deal-info">
+        <h3>ASUS ROG Ally X 2024</h3>
+        <p>Ryzen Z1 Extreme · 24GB · 1TB SSD</p>
+        <div class="price price--lg"><span class="price__now"><small>AED</small>3,445</span><s class="price__was">3,959</s><span class="badge badge--sale">-13%</span></div>
+      </div>
+    </a>
+
+    <div class="hero__promo">
+      <img src="" data-img="1" alt="" class="hero__promo-img">
+      <span class="eyebrow eyebrow--light">Gaming laptops</span>
+      <h3>Predator power,<br>35% off</h3>
+      <a class="btn btn--light btn--sm" href="#deals">Shop now <svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <!-- Service strip -->
+  <section class="perks container" aria-label="Why shop with us">
+    <div><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><b>Secure checkout</b><span>Pay safely online</span></p></div>
+    <div><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4"/></svg><p><b>Easy returns</b><span>See our returns policy</span></p></div>
+    <div><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg><p><b>Need help?</b><span>Browse our FAQs</span></p></div>
+    <div><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V6z"/></svg><p><b>Talk to us</b><span>Contact our team</span></p></div>
+  </section>
+
+  <!-- Categories bento -->
+  <section class="section container" aria-labelledby="cat-title">
+    <div class="section__head">
+      <h2 id="cat-title">Shop by category</h2>
+      <a class="link" href="#">All categories <svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="cats">
+              <a class="cat cat--0" href="#" style="--tint: #F7E6E6">
+          <span class="cat__name">Computers</span>
+          <span class="cat__count">21 products</span>          <img src="" data-img="1" alt="" loading="lazy">
+          <span class="cat__go"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+              <a class="cat cat--1" href="#" style="--tint: #E9EDF5">
+          <span class="cat__name">Laptop Computers</span>
+                    <img src="" data-img="6" alt="" loading="lazy">
+          <span class="cat__go"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+              <a class="cat cat--2" href="#" style="--tint: #FDEBDD">
+          <span class="cat__name">Videogames</span>
+                    <img src="" data-img="7" alt="" loading="lazy">
+          <span class="cat__go"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+              <a class="cat cat--3" href="#" style="--tint: #ECEEEA">
+          <span class="cat__name">Computer Accessories</span>
+          <span class="cat__count">4 products</span>          <img src="" data-img="8" alt="" loading="lazy">
+          <span class="cat__go"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+              <a class="cat cat--4" href="#" style="--tint: #E6EEF9">
+          <span class="cat__name">USB Hubs</span>
+          <span class="cat__count">1 product</span>          <img src="" data-img="9" alt="" loading="lazy">
+          <span class="cat__go"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+            <div class="cat cat--more">
+        <span class="cat__name">More to explore</span>
+        <ul><li><a href="#">Desktop Computers</a></li><li><a href="#">All-in-One Desktops</a></li><li><a href="#">Desktop Computer Towers</a></li><li><a href="#">Computer Tablets</a></li><li><a href="#">PC Gaming Accessories</a></li><li><a href="#">PC Gaming Mice</a></li><li><a href="#">Electronics</a></li><li><a href="#">Toys</a></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deals carousel -->
+  <section class="section container" id="deals" aria-labelledby="deals-title">
+    <div class="section__head">
+      <div class="section__title">
+        <h2 id="deals-title">Top sellers</h2>
+        <span class="chip chip--sale"><svg class="i" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7z"/></svg> Black Friday prices</span>
+      </div>
+      <div class="section__tools">
+        <a class="link" href="#">View all deals <svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="arrows"><button class="iconbtn" data-scroll="deals-row" data-dir="-1" aria-label="Scroll left"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button class="iconbtn" data-scroll="deals-row" data-dir="1" aria-label="Scroll right"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      </div>
+    </div>
+    <div class="row" id="deals-row">
+      <article class="card card--grid" data-id="29152" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="10" alt="Acer Predator Helios Neo 16 Gaming laptop 14th Gen Intel Core i9-14900HX Processor 24 Cores Upto 5.80GHz/32GB DDR5 5600MHz RAM/1TB SED SSD/8GB Nvidia RTX4070/16″ 240Hz/WiFi-6E/RGB KB/Win11 Home/Black" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-35%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29152"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Acer</span>
+    <h3 class="card__title"><a href="#">Acer Predator Helios Neo 16 Gaming laptop 14th Gen Intel Core i9-14900HX Processor 24 Cores Upto 5.80GHz/32GB DDR5 5600MHz RAM/1TB SED SSD/8GB Nvidia RTX4070/16″ 240Hz/WiFi-6E/RGB KB/Win11 Home/Black</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>4,328</span>
+      <s class="price__was">6,699</s>    </div>
+    <span class="save">Save AED 2,371</span>  </div>
+</article>
+<article class="card card--grid" data-id="29214" data-cat="handhelds">
+  <div class="card__media">
+    <img src="" data-img="11" alt="ASUS ROG Ally RC71L-NH019W (White) Gaming Handheld, AMD Ryzen Z1 Processor 16GB 512GB SSD, AMD Radeon, Windows 11 Home, 7-inch 120Hz/7ms, Gorilla Glass DXC, Touch Screen, Free 3 months Xbox Game Pass" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-30%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29214"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS ROG Ally RC71L-NH019W (White) Gaming Handheld, AMD Ryzen Z1 Processor 16GB 512GB SSD, AMD Radeon, Windows 11 Home, 7-inch 120Hz/7ms, Gorilla Glass DXC, Touch Screen, Free 3 months Xbox Game Pass</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>1,880</span>
+      <s class="price__was">2,699</s>    </div>
+    <span class="save">Save AED 819</span>  </div>
+</article>
+<article class="card card--grid" data-id="29142" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="12" alt="Lenovo Legion 5 16IRX9 Gaming Laptop, AI-Enhanced Performance LA1 AI Chip, 16” WQXGA (2560×1600) 165Hz, Intel® Core™ i9-14900HX, 32GB DDR5 RAM, 1TB SSD, NVIDIA® RTX™ 4060 8GB, Win11 Home – Luna Grey" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-18%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29142"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Lenovo</span>
+    <h3 class="card__title"><a href="#">Lenovo Legion 5 16IRX9 Gaming Laptop, AI-Enhanced Performance LA1 AI Chip, 16” WQXGA (2560×1600) 165Hz, Intel® Core™ i9-14900HX, 32GB DDR5 RAM, 1TB SSD, NVIDIA® RTX™ 4060 8GB, Win11 Home – Luna Grey</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>4,940</span>
+      <s class="price__was">5,999</s>    </div>
+    <span class="save">Save AED 1,059</span>  </div>
+</article>
+<article class="card card--grid" data-id="29049" data-cat="handhelds">
+  <div class="card__media">
+    <img src="" data-img="13" alt="ASUS ROG Ally X 2024/RC72LA-NH007W/AMD Ryzen Z1 Extreme/24GB RAM/1TB SSD/Windows 11/Touchscreen/Black/Includes 3 Months Game Pass Trial" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-13%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29049"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS ROG Ally X 2024/RC72LA-NH007W/AMD Ryzen Z1 Extreme/24GB RAM/1TB SSD/Windows 11/Touchscreen/Black/Includes 3 Months Game Pass Trial</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>3,445</span>
+      <s class="price__was">3,959</s>    </div>
+    <span class="save">Save AED 514</span>  </div>
+</article>
+<article class="card card--grid" data-id="29605" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="14" alt="ASUS Vivobook 15 Laptop, 15.6″ FHD Display, Intel Core i7-1355U Processor, 16GB RAM, 512GB SSD, Win 11, Intel Iris XE Graphics, Quiet Blue, X1504VA-NJ121W" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-10%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29605"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS Vivobook 15 Laptop, 15.6″ FHD Display, Intel Core i7-1355U Processor, 16GB RAM, 512GB SSD, Win 11, Intel Iris XE Graphics, Quiet Blue, X1504VA-NJ121W</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>2,000</span>
+      <s class="price__was">2,215</s>    </div>
+    <span class="save">Save AED 215</span>  </div>
+</article>
+<article class="card card--grid" data-id="29166" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="15" alt="ASUS TUF F15 FX507VI 13th Gen Intel Core i7-13620H/16GB RAM DDR5/1TB SSD/NVIDIA GeForce RTX 4070 8GB/15.6′ FHD(1920×1080) 144Hz/Windows 11 Home/1-Zone RGB, English KB- Mecha Gray (Upgraded)" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-7%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29166"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS TUF F15 FX507VI 13th Gen Intel Core i7-13620H/16GB RAM DDR5/1TB SSD/NVIDIA GeForce RTX 4070 8GB/15.6′ FHD(1920×1080) 144Hz/Windows 11 Home/1-Zone RGB, English KB- Mecha Gray (Upgraded)</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>4,280</span>
+      <s class="price__was">4,599</s>    </div>
+    <span class="save">Save AED 319</span>  </div>
+</article>
+    </div>
+  </section>
+
+  <!-- Promo duo -->
+  <section class="section container duo" aria-label="Offers">
+    <a class="duo__card duo__card--rose" href="#">
+      <div class="duo__copy">
+        <span class="badge badge--sale">-30%</span>
+        <h3>Discounts 30% for all accessories</h3>
+        <span class="link">View more <svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <img src="" data-img="16" alt="Monitor, keyboard and desk accessories" loading="lazy">
+    </a>
+    <a class="duo__card duo__card--ink" href="#">
+      <div class="duo__copy">
+        <span class="badge badge--new">New</span>
+        <h3>Best new gaming accessories</h3>
+        <span class="link">View more <svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <img src="" data-img="17" alt="Playing a game with a controller" loading="lazy">
+    </a>
+  </section>
+
+  <!-- Most popular with filter tabs -->
+  <section class="section container" id="popular" aria-labelledby="pop-title">
+    <div class="section__head">
+      <h2 id="pop-title">Most popular</h2>
+      <div class="seg" role="tablist" data-filter>
+        <button role="tab" aria-selected="true" class="is-active" data-f="all">All</button>
+        <button role="tab" aria-selected="false" data-f="laptops">Laptops</button>
+        <button role="tab" aria-selected="false" data-f="handhelds">Handhelds &amp; consoles</button>
+        <button role="tab" aria-selected="false" data-f="accessories">Accessories</button>
+      </div>
+    </div>
+    <div class="grid" data-filter-grid>
+      <article class="card card--grid" data-id="29116" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="18" alt="ASUS TUF 15.6 i7 RTX 4070 Premium Gaming Laptop, 15.6″ FHD 1920 * 1080 144Hz, Intel i7-13620H (Beats Intel i9-12900), NVIDIA GeForce RTX 4070, 32GB DDR5, 2TB SSD, RGB Backlit Keyboard, Windows 11 Pro" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29116"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS TUF 15.6 i7 RTX 4070 Premium Gaming Laptop, 15.6″ FHD 1920 * 1080 144Hz, Intel i7-13620H (Beats Intel i9-12900), NVIDIA GeForce RTX 4070, 32GB DDR5, 2TB SSD, RGB Backlit Keyboard, Windows 11 Pro</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>4,565</span>
+          </div>
+      </div>
+</article>
+<article class="card card--grid" data-id="29142" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="12" alt="Lenovo Legion 5 16IRX9 Gaming Laptop, AI-Enhanced Performance LA1 AI Chip, 16” WQXGA (2560×1600) 165Hz, Intel® Core™ i9-14900HX, 32GB DDR5 RAM, 1TB SSD, NVIDIA® RTX™ 4060 8GB, Win11 Home – Luna Grey" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-18%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29142"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Lenovo</span>
+    <h3 class="card__title"><a href="#">Lenovo Legion 5 16IRX9 Gaming Laptop, AI-Enhanced Performance LA1 AI Chip, 16” WQXGA (2560×1600) 165Hz, Intel® Core™ i9-14900HX, 32GB DDR5 RAM, 1TB SSD, NVIDIA® RTX™ 4060 8GB, Win11 Home – Luna Grey</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>4,940</span>
+      <s class="price__was">5,999</s>    </div>
+    <span class="save">Save AED 1,059</span>  </div>
+</article>
+<article class="card card--grid" data-id="29082" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="19" alt="ASUS Vivobook Pro 15 OLED 2024 Gaming Laptop 15.6″ FHD 16-Core Intel Ultra 7 155H 16GB DDR5 1TB SSD NVIDIA GeForce RTX 3050 6GB Thunderbolt 4 Wi-Fi 6E Backlit Keyboard Win11 Pro" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29082"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS Vivobook Pro 15 OLED 2024 Gaming Laptop 15.6″ FHD 16-Core Intel Ultra 7 155H 16GB DDR5 1TB SSD NVIDIA GeForce RTX 3050 6GB Thunderbolt 4 Wi-Fi 6E Backlit Keyboard Win11 Pro</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>3,510</span>
+          </div>
+      </div>
+</article>
+<article class="card card--grid" data-id="28871" data-cat="handhelds">
+  <div class="card__media">
+    <img src="" data-img="20" alt="ASUS ROG Ally RC71L White Gaming Handheld, AMD Ryzen Z1 Extreme 16GB 512GB SSD, Radeon Navi3, WIN11 HOME, 7-inch 120Hz/7ms, Gorilla Glass DXC, Touch Screen, Fingerprint, Free 3 months Xbox Game Pass" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="28871"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS ROG Ally RC71L White Gaming Handheld, AMD Ryzen Z1 Extreme 16GB 512GB SSD, Radeon Navi3, WIN11 HOME, 7-inch 120Hz/7ms, Gorilla Glass DXC, Touch Screen, Fingerprint, Free 3 months Xbox Game Pass</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>1,850</span>
+          </div>
+      </div>
+</article>
+<article class="card card--grid" data-id="29022" data-cat="handhelds">
+  <div class="card__media">
+    <img src="" data-img="21" alt="PURTCH Newest 2022 Model Switch OLED Display with White Controllers and Dock – 7″ 1280 x 720 OLED Touchscreen Display, 64GB Internal Storage, 802.11AC WiFi, Bluetooth 4.1, Ethernet, Type-C" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29022"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">PURTCH</span>
+    <h3 class="card__title"><a href="#">PURTCH Newest 2022 Model Switch OLED Display with White Controllers and Dock – 7″ 1280 x 720 OLED Touchscreen Display, 64GB Internal Storage, 802.11AC WiFi, Bluetooth 4.1, Ethernet, Type-C</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>1,005</span>
+          </div>
+      </div>
+</article>
+<article class="card card--grid" data-id="28852" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="22" alt="HP Victus 15.6 i5 Gaming Laptop" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="28852"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">HP</span>
+    <h3 class="card__title"><a href="#">HP Victus 15.6 i5 Gaming Laptop</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>200</span>
+          </div>
+      </div>
+</article>
+<article class="card card--grid" data-id="28955" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="23" alt="Lenovo Newest V15 Gen 4 Business Laptop, 15.6″ FHD Display, Intel Core i5-13420H (Beat i7-1355U), 16GB RAM, 512GB SSD, HDMI, RJ45, Webcam, Numeric Keypad, Wi-Fi, Windows 11 Pro, Black" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="28955"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Lenovo</span>
+    <h3 class="card__title"><a href="#">Lenovo Newest V15 Gen 4 Business Laptop, 15.6″ FHD Display, Intel Core i5-13420H (Beat i7-1355U), 16GB RAM, 512GB SSD, HDMI, RJ45, Webcam, Numeric Keypad, Wi-Fi, Windows 11 Pro, Black</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>1,623</span>
+          </div>
+      </div>
+</article>
+<article class="card card--grid" data-id="29049" data-cat="handhelds">
+  <div class="card__media">
+    <img src="" data-img="13" alt="ASUS ROG Ally X 2024/RC72LA-NH007W/AMD Ryzen Z1 Extreme/24GB RAM/1TB SSD/Windows 11/Touchscreen/Black/Includes 3 Months Game Pass Trial" loading="lazy">
+    <div class="card__badges">
+      <span class="badge badge--sale">-13%</span>          </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29049"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS ROG Ally X 2024/RC72LA-NH007W/AMD Ryzen Z1 Extreme/24GB RAM/1TB SSD/Windows 11/Touchscreen/Black/Includes 3 Months Game Pass Trial</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>3,445</span>
+      <s class="price__was">3,959</s>    </div>
+    <span class="save">Save AED 514</span>  </div>
+</article>
+<article class="card card--grid" data-id="29175" data-cat="accessories">
+  <div class="card__media">
+    <img src="" data-img="24" alt="Redragon M916 PRO 3-Mode Wireless Gaming Mouse, Hype-Speed 4K Polling Rate, 49G Ultra-Light 26K DPI Gamer Mouse w/Ergonomic Natural Grip Build, Redefinable Macro Buttons" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29175"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Redragon</span>
+    <h3 class="card__title"><a href="#">Redragon M916 PRO 3-Mode Wireless Gaming Mouse, Hype-Speed 4K Polling Rate, 49G Ultra-Light 26K DPI Gamer Mouse w/Ergonomic Natural Grip Build, Redefinable Macro Buttons</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>170</span>
+          </div>
+      </div>
+</article>
+<article class="card card--grid" data-id="29103" data-cat="accessories">
+  <div class="card__media">
+    <img src="" data-img="25" alt="Sony Playstation 4 Controller Charging Station" loading="lazy">
+    <div class="card__badges">
+                </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29103"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Sony</span>
+    <h3 class="card__title"><a href="#">Sony Playstation 4 Controller Charging Station</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>116</span>
+          </div>
+      </div>
+</article>
+    </div>
+  </section>
+
+  <!-- Exclusive spotlight (full-bleed dark) -->
+  <section class="spot" aria-labelledby="spot-title">
+    <div class="container spot__inner">
+      <div class="spot__copy">
+        <span class="eyebrow eyebrow--light">Only at Game Over</span>
+        <h2 id="spot-title">Game Over exclusive products</h2>
+        <p>Hand-picked gaming machines for serious players in Dubai.</p>
+        <a class="btn btn--primary" href="#">Shop exclusives <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="spot__items" id="spot-items">
+                  <a class="pod" href="#">
+            <span class="badge badge--sale">-35%</span>
+            <img src="" data-img="1" alt="Acer Predator Helios Neo 16" loading="lazy">
+            <b>Acer Predator Helios Neo 16</b>
+            <span class="pod__price">AED 4,328 <s>6,699</s></span>
+          </a>
+                  <a class="pod" href="#">
+            <span class="badge badge--sale">-13%</span>
+            <img src="" data-img="5" alt="ASUS ROG Ally X 2024" loading="lazy">
+            <b>ASUS ROG Ally X 2024</b>
+            <span class="pod__price">AED 3,445 <s>3,959</s></span>
+          </a>
+                  <a class="pod" href="#">
+            <span class="badge badge--sale">-18%</span>
+            <img src="" data-img="26" alt="Lenovo Legion 5 16IRX9" loading="lazy">
+            <b>Lenovo Legion 5 16IRX9</b>
+            <span class="pod__price">AED 4,940 <s>5,999</s></span>
+          </a>
+              </div>
+      <div class="spot__nav" data-carousel="spot-items">
+        <button class="spot__arrow" type="button" data-prev aria-label="Previous product"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        <div class="spot__dots" role="tablist" aria-label="Choose a product">
+          <button type="button" role="tab" class="is-active" aria-label="Show Acer Predator Helios Neo 16" data-dot="0"></button><button type="button" role="tab" class="" aria-label="Show ASUS ROG Ally X 2024" data-dot="1"></button><button type="button" role="tab" class="" aria-label="Show Lenovo Legion 5 16IRX9" data-dot="2"></button>        </div>
+        <button class="spot__arrow" type="button" data-next aria-label="Next product"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands marquee -->
+  <section class="section container" aria-labelledby="brand-title">
+    <div class="section__head"><h2 id="brand-title">Shop by brand</h2><a class="link" href="#">All brands <svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="marquee" data-marquee>
+      <div class="marquee__track">
+                  <a class="brand" href="#" ><b>ASUS</b><span>9 products</span></a>
+                  <a class="brand" href="#" ><b>Lenovo</b><span>5 products</span></a>
+                  <a class="brand" href="#" ><b>HP</b><span>3 products</span></a>
+                  <a class="brand" href="#" ><b>Acer</b><span>1 product</span></a>
+                  <a class="brand" href="#" ><b>MSI</b><span>1 product</span></a>
+                  <a class="brand" href="#" ><b>Redragon</b><span>1 product</span></a>
+                  <a class="brand" href="#" ><b>Sony</b><span>1 product</span></a>
+                  <a class="brand" href="#" ><b>PURTCH</b><span>1 product</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>ASUS</b><span>9 products</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>Lenovo</b><span>5 products</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>HP</b><span>3 products</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>Acer</b><span>1 product</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>MSI</b><span>1 product</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>Redragon</b><span>1 product</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>Sony</b><span>1 product</span></a>
+                  <a class="brand" href="#" aria-hidden="true" tabindex="-1"><b>PURTCH</b><span>1 product</span></a>
+              </div>
+    </div>
+  </section>
+
+  <!-- New arrivals -->
+  <section class="section container" id="arrivals" aria-labelledby="new-title">
+    <div class="section__head"><h2 id="new-title">New arrivals</h2><a class="link" href="#">Shop new in <svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="list">
+      <article class="card card--row" data-id="29184" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="27" alt="Lenovo Gen 12 ThinkPad X1 Carbon Laptop (14″ FHD+ Touchscreen, Intel Core Ultra 7 165U vPro, 32GB LPDDR5x-6400MHz, 1TB SSD), AI PC, Backlit, FP, IST Hub, 1080p Webcam, Win 11 Pro w/AI Copilot, Black" loading="lazy">
+    <div class="card__badges">
+            <span class="badge badge--new">New</span>    </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29184"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Lenovo</span>
+    <h3 class="card__title"><a href="#">Lenovo Gen 12 ThinkPad X1 Carbon Laptop (14″ FHD+ Touchscreen, Intel Core Ultra 7 165U vPro, 32GB LPDDR5x-6400MHz, 1TB SSD), AI PC, Backlit, FP, IST Hub, 1080p Webcam, Win 11 Pro w/AI Copilot, Black</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>6,453</span>
+          </div>
+      </div>
+</article>
+<article class="card card--row" data-id="29204" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="28" alt="ASUS – Zenbook Q425MA 14 OLED Ultrabook Laptop Intel EVO Edition 16-Core Ultra 7 155H, 16GB, 1TB SSD, 14 Inch WUXGA OLED Touchscreen, Backlit Keyboard, Win 11 Pro, Jasper Gray" loading="lazy">
+    <div class="card__badges">
+            <span class="badge badge--new">New</span>    </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29204"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS – Zenbook Q425MA 14 OLED Ultrabook Laptop Intel EVO Edition 16-Core Ultra 7 155H, 16GB, 1TB SSD, 14 Inch WUXGA OLED Touchscreen, Backlit Keyboard, Win 11 Pro, Jasper Gray</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>3,230</span>
+          </div>
+      </div>
+</article>
+<article class="card card--row" data-id="29246" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="29" alt="MSI Katana 15.6 inch 144Hz Gaming Laptop Intel Core i7-13620H NVIDIA GeForce RTX 4050 16GB DDR5 1TB SSD Black (2024)" loading="lazy">
+    <div class="card__badges">
+            <span class="badge badge--new">New</span>    </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29246"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">MSI</span>
+    <h3 class="card__title"><a href="#">MSI Katana 15.6 inch 144Hz Gaming Laptop Intel Core i7-13620H NVIDIA GeForce RTX 4050 16GB DDR5 1TB SSD Black (2024)</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>3,285</span>
+          </div>
+      </div>
+</article>
+<article class="card card--row" data-id="29238" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="30" alt="HP Victus 15-FA Gaming Laptop, 2024, 15.6″ 1920 x 1080 144Hz, Intel 8-Core i5-13420H, NVIDIA RTX 4050 6GB, 16GB DDR4, 1TB SSD, Win11 Pro, Backlit KB, Wi-Fi 6, 720p Camera, Mica Silver (upgrade)" loading="lazy">
+    <div class="card__badges">
+            <span class="badge badge--new">New</span>    </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29238"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">HP</span>
+    <h3 class="card__title"><a href="#">HP Victus 15-FA Gaming Laptop, 2024, 15.6″ 1920 x 1080 144Hz, Intel 8-Core i5-13420H, NVIDIA RTX 4050 6GB, 16GB DDR4, 1TB SSD, Win11 Pro, Backlit KB, Wi-Fi 6, 720p Camera, Mica Silver (upgrade)</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>2,720</span>
+          </div>
+      </div>
+</article>
+<article class="card card--row" data-id="29196" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="31" alt="Lenovo IdeaPad Slim 3 15IRH8 Laptop | 15.6″ FHD Intel Core i7-13620H 16GB RAM 512GB SSD | Camera FHD 1080p | Windows 11/Arctic Grey (UPGRADE)" loading="lazy">
+    <div class="card__badges">
+            <span class="badge badge--new">New</span>    </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29196"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">Lenovo</span>
+    <h3 class="card__title"><a href="#">Lenovo IdeaPad Slim 3 15IRH8 Laptop | 15.6″ FHD Intel Core i7-13620H 16GB RAM 512GB SSD | Camera FHD 1080p | Windows 11/Arctic Grey (UPGRADE)</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>1,974</span>
+          </div>
+      </div>
+</article>
+<article class="card card--row" data-id="29316" data-cat="laptops">
+  <div class="card__media">
+    <img src="" data-img="32" alt="ASUS ROG Strix G16 Gaming Laptop, 16” WUXGA 165Hz, GeForce RTX 4060 140W, 13th Gen Intel 14-Core i7-13650HX, 32GB DDR5, 1TB PCIe SSD, Thunderbolt 4, 4-Zone RGB, Win 11 Pro, Eclipse Gray" loading="lazy">
+    <div class="card__badges">
+            <span class="badge badge--new">New</span>    </div>
+    <button class="card__wish" type="button" aria-label="Add to wishlist" aria-pressed="false" data-wish><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg></button>
+    <button class="card__add" type="button" data-add="29316"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span></button>
+  </div>
+  <div class="card__body">
+    <span class="card__brand">ASUS</span>
+    <h3 class="card__title"><a href="#">ASUS ROG Strix G16 Gaming Laptop, 16” WUXGA 165Hz, GeForce RTX 4060 140W, 13th Gen Intel 14-Core i7-13650HX, 32GB DDR5, 1TB PCIe SSD, Thunderbolt 4, 4-Zone RGB, Win 11 Pro, Eclipse Gray</a></h3>
+    <div class="price">
+      <span class="price__now"><small>AED</small>300</span>
+          </div>
+      </div>
+</article>
+    </div>
+  </section>
+
+</main>
+
+<section class="join container" aria-labelledby="join-title">
+  <div class="join__card">
+    <div class="join__copy">
+      <span class="eyebrow eyebrow--light"><svg class="i" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Newsletter</span>
+      <h2 id="join-title">Learn how to get a 30% discount on all products.</h2>
+      <p>Black Friday codes, new arrivals and member-only drops — straight to your inbox.</p>
+      <form class="join__form" data-join onsubmit="return false">
+        <label class="sr" for="join-email">Email address</label>
+        <input id="join-email" type="email" placeholder="Your email address" required>
+        <button type="submit" class="btn btn--dark">Sign up <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+      <small>Will be used in accordance with our <a href="#">Privacy Policy</a>.</small>
+    </div>
+    <div class="join__apps">
+      <img src="" data-img="33" alt="" class="join__mark">
+      <p>Shop Game Over on the go</p>
+      <div class="apps">
+        <a class="app" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small>App Store</span></a>
+        <a class="app" href="#"><svg width="20" height="22" viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1l11 11L1 23c-.4-.2-.6-.7-.6-1.2V2.2C.4 1.7.6 1.2 1 1z" fill="#3BCCFF"/><path d="M15.5 8.5 12 12 1 1c.2-.1.6-.1 1 .1l13.5 7.4z" fill="#48FF48"/><path d="M15.5 15.5 2 22.9c-.4.2-.8.2-1 .1l11-11 3.5 3.5z" fill="#FF3A44"/><path d="m20 11-4.5 4.5L12 12l3.5-3.5L20 11c.9.5.9 1.5 0 2z" fill="#FFD400"/></svg><span><small>Get it on</small>Google Play</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="container">
+
+    <div class="fbrand">
+      <a class="fbrand__logo" href="#" aria-label="Game Over DXB — home"><img src="" data-img="0" alt="Game Over" width="104" height="99"></a>
+      <div class="fbrand__text">
+        <h2>Game Over DXB</h2>
+        <p>Your Dubai store for gaming laptops, handhelds, computers and accessories — from ASUS, Lenovo, HP, Acer, MSI and more.</p>
+      </div>
+      <div class="fbrand__social">
+        <span>Follow us</span>
+        <div class="social">
+          <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg></a>
+          <a href="#" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.3l-7.2 8.2L22.4 21h-6.6l-5.2-6.8L4.6 21H1.3l7.7-8.8L1 3h6.8l4.7 6.2L17.8 3zm-1.2 16.2h1.8L6.5 4.7H4.5l12.1 14.5z"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 21l2-8M8.5 14.5C6 13 6.5 6 12.5 6c4 0 5.5 3 5 6-.5 3-2.5 4.5-4.5 4s-1.5-3-1-4.5"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3V9zm6 0h3v1.7c.6-1 1.8-2 3.8-2 3.5 0 4.2 2.2 4.2 5.2V21h-3v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21H9V9z"/></svg></a>
+          <a href="#" aria-label="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.3 2.9 11.5c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4zM9.4 14.1l9-5.7c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2-1.6-4.6z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="fgrid">
+      <div class="fcol fcol--contact">
+        <h4>Get in touch</h4>
+        <ul class="fcontact">
+          <li><span class="fcontact__ic"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><small>Call us</small>[Phone number]</span></li>
+          <li><span class="fcontact__ic"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email us</small>[Email address]</span></li>
+          <li><span class="fcontact__ic"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Visit our store</small>[Store address], Dubai, UAE</span></li>
+          <li><span class="fcontact__ic"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Opening hours</small>[Opening hours]</span></li>
+        </ul>
+      </div>
+
+      <div class="ftr__links">
+        <details open><summary>Shop</summary>
+          <ul><li><a href="#">Computers</a></li><li><a href="#">Laptop Computers</a></li><li><a href="#">Desktop Computers</a></li><li><a href="#">Computer Tablets</a></li><li><a href="#">Computer Accessories</a></li><li><a href="#">Electronics</a></li><li><a href="#">Videogames</a></li></ul>
+        </details>
+        <details open><summary>Company</summary>
+          <ul><li><a href="#">Home</a></li><li><a href="#">About us</a></li><li><a href="#">Contact us</a></li><li><a href="#">Blog</a></li><li><a href="#">Shop</a></li><li><a href="#">Latest News</a></li></ul>
+        </details>
+        <details open><summary>Customer care</summary>
+          <ul><li><a href="#">My account</a></li><li><a href="#">Wishlist</a></li><li><a href="#">Compare</a></li><li><a href="#">Cart</a></li><li><a href="#">Returns</a></li><li><a href="#">FAQs</a></li></ul>
+        </details>
+      </div>
+
+      <div class="fcol fcol--side">
+        <div>
+          <h4>Language</h4>
+          <div class="ftr__langs" role="group" aria-label="Language"><button class="is-active" type="button">English</button><button type="button">العربية</button><button type="button">Русский</button></div>
+        </div>
+        <div>
+          <h4>We accept</h4>
+          <div class="pay" aria-label="Payment methods"><span>VISA</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span></div>
+          <p class="ftr__secure"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Secure checkout</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ftr__bottom">
+      <div class="ftr__copy"><img src="" data-img="33" alt="" width="38" height="36"><p>© 2026 Gameoverdxb. All rights reserved.</p></div>
+      <nav aria-label="Legal"><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a><a href="#">Our Sitemap</a></nav>
+      <button class="totop" type="button" data-totop><span>Back to top</span><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+    </div>
+  </div>
+</footer>
+
+<!-- Phone tab bar -->
+<nav class="tabbar" aria-label="Shortcuts">
+  <a href="#" class="is-active"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>Home</a>
+  <button type="button" data-drawer-open="menu"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Categories</button>
+  <a href="#"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg><span class="count" data-wish-count>0</span>Wishlist</a>
+  <button type="button" data-drawer-open="cart"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="count" data-cart-count>0</span>Cart</button>
+  <a href="#"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.6-4 4.6-6 8-6s6.4 2 8 6"/></svg>Account</a>
+</nav>
+
+<!-- Drawers -->
+<div class="scrim" data-scrim hidden></div>
+
+<aside class="drawer drawer--right" data-drawer="cart" aria-label="Cart" hidden>
+  <div class="drawer__head">
+    <h2>Your cart <span data-cart-count>0</span></h2>
+    <button type="button" class="iconbtn" data-drawer-close aria-label="Close cart"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="drawer__body" data-cart-items data-lenis-prevent>
+    <div class="empty"><svg class="i" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><p>Your cart is empty</p><span>Add something you love — it shows up here.</span></div>
+  </div>
+  <div class="drawer__foot">
+    <div class="drawer__row"><span>Subtotal</span><b data-cart-total>AED 0</b></div>
+    <div class="drawer__row drawer__row--muted"><span>Promo code <b>BFRIDAY70</b> can be applied at checkout</span></div>
+    <a class="btn btn--primary btn--block" href="#">Checkout <svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</aside>
+
+<aside class="drawer drawer--left mnav" data-drawer="menu" aria-label="Menu" hidden>
+  <div class="mnav__head">
+    <img src="" data-img="0" alt="Game Over" class="mnav__logo">
+    <button type="button" class="mnav__close" data-drawer-close aria-label="Close menu"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+
+  <div class="mnav__body" data-lenis-prevent>
+    <div class="mnav__quick">
+      <a href="#"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.6-4 4.6-6 8-6s6.4 2 8 6"/></svg><span>Sign in</span></a>
+      <a href="#"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.2C1.9 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.1 0 5.4 2.9 4.3 6.3C19.5 15.4 12 20 12 20z"/></svg><span>Wishlist</span></a>
+      <a href="#deals" class="is-deal"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7z"/></svg><span>Deals</span></a>
+    </div>
+
+    <nav class="mnav__menu" aria-label="Main menu">
+              <a href="#" class="is-current" aria-current="page">Home</a>
+              <a href="#">About us</a>
+              <a href="#">Contact us</a>
+              <a href="#">Blog</a>
+              <a href="#">Shop</a>
+          </nav>
+
+    <p class="mnav__label">Shop by category</p>
+    <div class="mnav__cats">
+      <a href="#">Computers</a><a href="#">Laptop Computers</a><a href="#">Desktop Computers</a><a href="#">Computer Tablets</a><a href="#">Computer Accessories</a><a href="#">PC Gaming</a><a href="#">Electronics</a><a href="#">Videogames</a><a href="#">Toys</a><a href="#">USB Hubs</a>    </div>
+  </div>
+
+  <div class="mnav__foot">
+    <div class="mnav__langs" role="group" aria-label="Language"><button class="is-active" type="button">EN</button><button type="button">عربي</button><button type="button">RU</button></div>
+    <a href="#" class="mnav__help"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg>FAQs</a>
+  </div>
+</aside>
+
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+
+<script>window.GO_PRODUCTS = [{"id":29152,"brand":"Acer","name":"Acer Predator Helios Neo 16 Gaming laptop 14th Gen Intel Core i9-14900HX Processor 24 Cores Upto 5.80GHz/32GB DDR5 5600MHz RAM/1TB SED SSD/8GB Nvidia RTX4070/16″ 240Hz/WiFi-6E/RGB KB/Win11 Home/Black","price":4328,"was":6699,"img":IMG[10]},{"id":29142,"brand":"Lenovo","name":"Lenovo Legion 5 16IRX9 Gaming Laptop, AI-Enhanced Performance LA1 AI Chip, 16” WQXGA (2560×1600) 165Hz, Intel® Core™ i9-14900HX, 32GB DDR5 RAM, 1TB SSD, NVIDIA® RTX™ 4060 8GB, Win11 Home – Luna Grey","price":4940,"was":5999,"img":IMG[12]},{"id":29214,"brand":"ASUS","name":"ASUS ROG Ally RC71L-NH019W (White) Gaming Handheld, AMD Ryzen Z1 Processor 16GB 512GB SSD, AMD Radeon, Windows 11 Home, 7-inch 120Hz/7ms, Gorilla Glass DXC, Touch Screen, Free 3 months Xbox Game Pass","price":1880,"was":2699,"img":IMG[11]},{"id":29049,"brand":"ASUS","name":"ASUS ROG Ally X 2024/RC72LA-NH007W/AMD Ryzen Z1 Extreme/24GB RAM/1TB SSD/Windows 11/Touchscreen/Black/Includes 3 Months Game Pass Trial","price":3445,"was":3959,"img":IMG[13]},{"id":29166,"brand":"ASUS","name":"ASUS TUF F15 FX507VI 13th Gen Intel Core i7-13620H/16GB RAM DDR5/1TB SSD/NVIDIA GeForce RTX 4070 8GB/15.6′ FHD(1920×1080) 144Hz/Windows 11 Home/1-Zone RGB, English KB- Mecha Gray (Upgraded)","price":4280,"was":4599,"img":IMG[15]},{"id":29605,"brand":"ASUS","name":"ASUS Vivobook 15 Laptop, 15.6″ FHD Display, Intel Core i7-1355U Processor, 16GB RAM, 512GB SSD, Win 11, Intel Iris XE Graphics, Quiet Blue, X1504VA-NJ121W","price":2000,"was":2215,"img":IMG[14]},{"id":29116,"brand":"ASUS","name":"ASUS TUF 15.6 i7 RTX 4070 Premium Gaming Laptop, 15.6″ FHD 1920 * 1080 144Hz, Intel i7-13620H (Beats Intel i9-12900), NVIDIA GeForce RTX 4070, 32GB DDR5, 2TB SSD, RGB Backlit Keyboard, Windows 11 Pro","price":4565,"was":null,"img":IMG[18]},{"id":29082,"brand":"ASUS","name":"ASUS Vivobook Pro 15 OLED 2024 Gaming Laptop 15.6″ FHD 16-Core Intel Ultra 7 155H 16GB DDR5 1TB SSD NVIDIA GeForce RTX 3050 6GB Thunderbolt 4 Wi-Fi 6E Backlit Keyboard Win11 Pro","price":3510,"was":null,"img":IMG[19]},{"id":28852,"brand":"HP","name":"HP Victus 15.6 i5 Gaming Laptop","price":200,"was":null,"img":IMG[22]},{"id":28955,"brand":"Lenovo","name":"Lenovo Newest V15 Gen 4 Business Laptop, 15.6″ FHD Display, Intel Core i5-13420H (Beat i7-1355U), 16GB RAM, 512GB SSD, HDMI, RJ45, Webcam, Numeric Keypad, Wi-Fi, Windows 11 Pro, Black","price":1623,"was":null,"img":IMG[23]},{"id":28871,"brand":"ASUS","name":"ASUS ROG Ally RC71L White Gaming Handheld, AMD Ryzen Z1 Extreme 16GB 512GB SSD, Radeon Navi3, WIN11 HOME, 7-inch 120Hz/7ms, Gorilla Glass DXC, Touch Screen, Fingerprint, Free 3 months Xbox Game Pass","price":1850,"was":null,"img":IMG[20]},{"id":29022,"brand":"PURTCH","name":"PURTCH Newest 2022 Model Switch OLED Display with White Controllers and Dock – 7″ 1280 x 720 OLED Touchscreen Display, 64GB Internal Storage, 802.11AC WiFi, Bluetooth 4.1, Ethernet, Type-C","price":1005,"was":null,"img":IMG[21]},{"id":29103,"brand":"Sony","name":"Sony Playstation 4 Controller Charging Station","price":116,"was":null,"img":IMG[25]},{"id":29175,"brand":"Redragon","name":"Redragon M916 PRO 3-Mode Wireless Gaming Mouse, Hype-Speed 4K Polling Rate, 49G Ultra-Light 26K DPI Gamer Mouse w/Ergonomic Natural Grip Build, Redefinable Macro Buttons","price":170,"was":null,"img":IMG[24]},{"id":29184,"brand":"Lenovo","name":"Lenovo Gen 12 ThinkPad X1 Carbon Laptop (14″ FHD+ Touchscreen, Intel Core Ultra 7 165U vPro, 32GB LPDDR5x-6400MHz, 1TB SSD), AI PC, Backlit, FP, IST Hub, 1080p Webcam, Win 11 Pro w/AI Copilot, Black","price":6453,"was":null,"img":IMG[27]},{"id":29204,"brand":"ASUS","name":"ASUS – Zenbook Q425MA 14 OLED Ultrabook Laptop Intel EVO Edition 16-Core Ultra 7 155H, 16GB, 1TB SSD, 14 Inch WUXGA OLED Touchscreen, Backlit Keyboard, Win 11 Pro, Jasper Gray","price":3230,"was":null,"img":IMG[28]},{"id":29246,"brand":"MSI","name":"MSI Katana 15.6 inch 144Hz Gaming Laptop Intel Core i7-13620H NVIDIA GeForce RTX 4050 16GB DDR5 1TB SSD Black (2024)","price":3285,"was":null,"img":IMG[29]},{"id":29238,"brand":"HP","name":"HP Victus 15-FA Gaming Laptop, 2024, 15.6″ 1920 x 1080 144Hz, Intel 8-Core i5-13420H, NVIDIA RTX 4050 6GB, 16GB DDR4, 1TB SSD, Win11 Pro, Backlit KB, Wi-Fi 6, 720p Camera, Mica Silver (upgrade)","price":2720,"was":null,"img":IMG[30]},{"id":29196,"brand":"Lenovo","name":"Lenovo IdeaPad Slim 3 15IRH8 Laptop | 15.6″ FHD Intel Core i7-13620H 16GB RAM 512GB SSD | Camera FHD 1080p | Windows 11/Arctic Grey (UPGRADE)","price":1974,"was":null,"img":IMG[31]},{"id":29316,"brand":"ASUS","name":"ASUS ROG Strix G16 Gaming Laptop, 16” WUXGA 165Hz, GeForce RTX 4060 140W, 13th Gen Intel 14-Core i7-13650HX, 32GB DDR5, 1TB PCIe SSD, Thunderbolt 4, 4-Zone RGB, Win 11 Pro, Eclipse Gray","price":300,"was":null,"img":IMG[32]}];</script>
+<script>
+!function(t,i){"object"==typeof exports&&"undefined"!=typeof module?module.exports=i():"function"==typeof define&&define.amd?define(i):(t="undefined"!=typeof globalThis?globalThis:t||self).Lenis=i()}(this,(function(){"use strict";function clamp(t,i,e){return Math.max(t,Math.min(i,e))}class Animate{constructor(){this.isRunning=!1,this.value=0,this.from=0,this.to=0,this.currentTime=0}advance(t){var i;if(!this.isRunning)return;let e=!1;if(this.duration&&this.easing){this.currentTime+=t;const i=clamp(0,this.currentTime/this.duration,1);e=i>=1;const s=e?1:this.easing(i);this.value=this.from+(this.to-this.from)*s}else this.lerp?(this.value=function damp(t,i,e,s){return function lerp(t,i,e){return(1-e)*t+e*i}(t,i,1-Math.exp(-e*s))}(this.value,this.to,60*this.lerp,t),Math.round(this.value)===this.to&&(this.value=this.to,e=!0)):(this.value=this.to,e=!0);e&&this.stop(),null===(i=this.onUpdate)||void 0===i||i.call(this,this.value,e)}stop(){this.isRunning=!1}fromTo(t,i,{lerp:e,duration:s,easing:o,onStart:n,onUpdate:l}){this.from=this.value=t,this.to=i,this.lerp=e,this.duration=s,this.easing=o,this.currentTime=0,this.isRunning=!0,null==n||n(),this.onUpdate=l}}class Dimensions{constructor(t,i,{autoResize:e=!0,debounce:s=250}={}){this.wrapper=t,this.content=i,this.width=0,this.height=0,this.scrollHeight=0,this.scrollWidth=0,this.resize=()=>{this.onWrapperResize(),this.onContentResize()},this.onWrapperResize=()=>{this.wrapper instanceof Window?(this.width=window.innerWidth,this.height=window.innerHeight):(this.width=this.wrapper.clientWidth,this.height=this.wrapper.clientHeight)},this.onContentResize=()=>{this.wrapper instanceof Window?(this.scrollHeight=this.content.scrollHeight,this.scrollWidth=this.content.scrollWidth):(this.scrollHeight=this.wrapper.scrollHeight,this.scrollWidth=this.wrapper.scrollWidth)},e&&(this.debouncedResize=function debounce(t,i){let e;return function(...s){let o=this;clearTimeout(e),e=setTimeout((()=>{e=void 0,t.apply(o,s)}),i)}}(this.resize,s),this.wrapper instanceof Window?window.addEventListener("resize",this.debouncedResize,!1):(this.wrapperResizeObserver=new ResizeObserver(this.debouncedResize),this.wrapperResizeObserver.observe(this.wrapper)),this.contentResizeObserver=new ResizeObserver(this.debouncedResize),this.contentResizeObserver.observe(this.content)),this.resize()}destroy(){var t,i;null===(t=this.wrapperResizeObserver)||void 0===t||t.disconnect(),null===(i=this.contentResizeObserver)||void 0===i||i.disconnect(),this.wrapper===window&&this.debouncedResize&&window.removeEventListener("resize",this.debouncedResize,!1)}get limit(){return{x:this.scrollWidth-this.width,y:this.scrollHeight-this.height}}}class Emitter{constructor(){this.events={}}emit(t,...i){var e;let s=this.events[t]||[];for(let t=0,o=s.length;t<o;t++)null===(e=s[t])||void 0===e||e.call(s,...i)}on(t,i){var e;return(null===(e=this.events[t])||void 0===e?void 0:e.push(i))||(this.events[t]=[i]),()=>{var e;this.events[t]=null===(e=this.events[t])||void 0===e?void 0:e.filter((t=>i!==t))}}off(t,i){var e;this.events[t]=null===(e=this.events[t])||void 0===e?void 0:e.filter((t=>i!==t))}destroy(){this.events={}}}const t=100/6,i={passive:!1};class VirtualScroll{constructor(e,s={wheelMultiplier:1,touchMultiplier:1}){this.element=e,this.options=s,this.touchStart={x:0,y:0},this.lastDelta={x:0,y:0},this.window={width:0,height:0},this.emitter=new Emitter,this.onTouchStart=t=>{const{clientX:i,clientY:e}=t.targetTouches?t.targetTouches[0]:t;this.touchStart.x=i,this.touchStart.y=e,this.lastDelta={x:0,y:0},this.emitter.emit("scroll",{deltaX:0,deltaY:0,event:t})},this.onTouchMove=t=>{const{clientX:i,clientY:e}=t.targetTouches?t.targetTouches[0]:t,s=-(i-this.touchStart.x)*this.options.touchMultiplier,o=-(e-this.touchStart.y)*this.options.touchMultiplier;this.touchStart.x=i,this.touchStart.y=e,this.lastDelta={x:s,y:o},this.emitter.emit("scroll",{deltaX:s,deltaY:o,event:t})},this.onTouchEnd=t=>{this.emitter.emit("scroll",{deltaX:this.lastDelta.x,deltaY:this.lastDelta.y,event:t})},this.onWheel=i=>{let{deltaX:e,deltaY:s,deltaMode:o}=i;e*=1===o?t:2===o?this.window.width:1,s*=1===o?t:2===o?this.window.height:1,e*=this.options.wheelMultiplier,s*=this.options.wheelMultiplier,this.emitter.emit("scroll",{deltaX:e,deltaY:s,event:i})},this.onWindowResize=()=>{this.window={width:window.innerWidth,height:window.innerHeight}},window.addEventListener("resize",this.onWindowResize,!1),this.onWindowResize(),this.element.addEventListener("wheel",this.onWheel,i),this.element.addEventListener("touchstart",this.onTouchStart,i),this.element.addEventListener("touchmove",this.onTouchMove,i),this.element.addEventListener("touchend",this.onTouchEnd,i)}on(t,i){return this.emitter.on(t,i)}destroy(){this.emitter.destroy(),window.removeEventListener("resize",this.onWindowResize,!1),this.element.removeEventListener("wheel",this.onWheel,i),this.element.removeEventListener("touchstart",this.onTouchStart,i),this.element.removeEventListener("touchmove",this.onTouchMove,i),this.element.removeEventListener("touchend",this.onTouchEnd,i)}}return class Lenis{constructor({wrapper:t=window,content:i=document.documentElement,eventsTarget:e=t,smoothWheel:s=!0,syncTouch:o=!1,syncTouchLerp:n=.075,touchInertiaMultiplier:l=35,duration:r,easing:h=(t=>Math.min(1,1.001-Math.pow(2,-10*t))),lerp:a=.1,infinite:c=!1,orientation:u="vertical",gestureOrientation:d="vertical",touchMultiplier:p=1,wheelMultiplier:m=1,autoResize:v=!0,prevent:g,virtualScroll:S,__experimental__naiveDimensions:w=!1}={}){this._isScrolling=!1,this._isStopped=!1,this._isLocked=!1,this._preventNextNativeScrollEvent=!1,this._resetVelocityTimeout=null,this.time=0,this.userData={},this.lastVelocity=0,this.velocity=0,this.direction=0,this.animate=new Animate,this.emitter=new Emitter,this.onPointerDown=t=>{1===t.button&&this.reset()},this.onVirtualScroll=t=>{if("function"==typeof this.options.virtualScroll&&!1===this.options.virtualScroll(t))return;const{deltaX:i,deltaY:e,event:s}=t;if(this.emitter.emit("virtual-scroll",{deltaX:i,deltaY:e,event:s}),s.ctrlKey)return;const o=s.type.includes("touch"),n=s.type.includes("wheel");this.isTouching="touchstart"===s.type||"touchmove"===s.type;if(this.options.syncTouch&&o&&"touchstart"===s.type&&!this.isStopped&&!this.isLocked)return void this.reset();const l=0===i&&0===e,r="vertical"===this.options.gestureOrientation&&0===e||"horizontal"===this.options.gestureOrientation&&0===i;if(l||r)return;let h=s.composedPath();h=h.slice(0,h.indexOf(this.rootElement));const a=this.options.prevent;if(h.find((t=>{var i,e,s,l,r;return t instanceof HTMLElement&&("function"==typeof a&&(null==a?void 0:a(t))||(null===(i=t.hasAttribute)||void 0===i?void 0:i.call(t,"data-lenis-prevent"))||o&&(null===(e=t.hasAttribute)||void 0===e?void 0:e.call(t,"data-lenis-prevent-touch"))||n&&(null===(s=t.hasAttribute)||void 0===s?void 0:s.call(t,"data-lenis-prevent-wheel"))||(null===(l=t.classList)||void 0===l?void 0:l.contains("lenis"))&&!(null===(r=t.classList)||void 0===r?void 0:r.contains("lenis-stopped")))})))return;if(this.isStopped||this.isLocked)return void s.preventDefault();if(!(this.options.syncTouch&&o||this.options.smoothWheel&&n))return this.isScrolling="native",void this.animate.stop();s.preventDefault();let c=e;"both"===this.options.gestureOrientation?c=Math.abs(e)>Math.abs(i)?e:i:"horizontal"===this.options.gestureOrientation&&(c=i);const u=o&&this.options.syncTouch,d=o&&"touchend"===s.type&&Math.abs(c)>5;d&&(c=this.velocity*this.options.touchInertiaMultiplier),this.scrollTo(this.targetScroll+c,Object.assign({programmatic:!1},u?{lerp:d?this.options.syncTouchLerp:1}:{lerp:this.options.lerp,duration:this.options.duration,easing:this.options.easing}))},this.onNativeScroll=()=>{if(null!==this._resetVelocityTimeout&&(clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=null),this._preventNextNativeScrollEvent)this._preventNextNativeScrollEvent=!1;else if(!1===this.isScrolling||"native"===this.isScrolling){const t=this.animatedScroll;this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity,this.velocity=this.animatedScroll-t,this.direction=Math.sign(this.animatedScroll-t),this.isScrolling="native",this.emit(),0!==this.velocity&&(this._resetVelocityTimeout=setTimeout((()=>{this.lastVelocity=this.velocity,this.velocity=0,this.isScrolling=!1,this.emit()}),400))}},window.lenisVersion="1.1.13",t&&t!==document.documentElement&&t!==document.body||(t=window),this.options={wrapper:t,content:i,eventsTarget:e,smoothWheel:s,syncTouch:o,syncTouchLerp:n,touchInertiaMultiplier:l,duration:r,easing:h,lerp:a,infinite:c,gestureOrientation:d,orientation:u,touchMultiplier:p,wheelMultiplier:m,autoResize:v,prevent:g,virtualScroll:S,__experimental__naiveDimensions:w},this.dimensions=new Dimensions(t,i,{autoResize:v}),this.updateClassName(),this.targetScroll=this.animatedScroll=this.actualScroll,this.options.wrapper.addEventListener("scroll",this.onNativeScroll,!1),this.options.wrapper.addEventListener("pointerdown",this.onPointerDown,!1),this.virtualScroll=new VirtualScroll(e,{touchMultiplier:p,wheelMultiplier:m}),this.virtualScroll.on("scroll",this.onVirtualScroll)}destroy(){this.emitter.destroy(),this.options.wrapper.removeEventListener("scroll",this.onNativeScroll,!1),this.options.wrapper.removeEventListener("pointerdown",this.onPointerDown,!1),this.virtualScroll.destroy(),this.dimensions.destroy(),this.cleanUpClassName()}on(t,i){return this.emitter.on(t,i)}off(t,i){return this.emitter.off(t,i)}setScroll(t){this.isHorizontal?this.rootElement.scrollLeft=t:this.rootElement.scrollTop=t}resize(){this.dimensions.resize(),this.animatedScroll=this.targetScroll=this.actualScroll,this.emit()}emit(){this.emitter.emit("scroll",this)}reset(){this.isLocked=!1,this.isScrolling=!1,this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity=0,this.animate.stop()}start(){this.isStopped&&(this.isStopped=!1,this.reset())}stop(){this.isStopped||(this.isStopped=!0,this.animate.stop(),this.reset())}raf(t){const i=t-(this.time||t);this.time=t,this.animate.advance(.001*i)}scrollTo(t,{offset:i=0,immediate:e=!1,lock:s=!1,duration:o=this.options.duration,easing:n=this.options.easing,lerp:l=this.options.lerp,onStart:r,onComplete:h,force:a=!1,programmatic:c=!0,userData:u}={}){if(!this.isStopped&&!this.isLocked||a){if("string"==typeof t&&["top","left","start"].includes(t))t=0;else if("string"==typeof t&&["bottom","right","end"].includes(t))t=this.limit;else{let e;if("string"==typeof t?e=document.querySelector(t):t instanceof HTMLElement&&(null==t?void 0:t.nodeType)&&(e=t),e){if(this.options.wrapper!==window){const t=this.rootElement.getBoundingClientRect();i-=this.isHorizontal?t.left:t.top}const s=e.getBoundingClientRect();t=(this.isHorizontal?s.left:s.top)+this.animatedScroll}}if("number"==typeof t){if(t+=i,t=Math.round(t),this.options.infinite?c&&(this.targetScroll=this.animatedScroll=this.scroll):t=clamp(0,t,this.limit),t===this.targetScroll)return null==r||r(this),void(null==h||h(this));if(this.userData=null!=u?u:{},e)return this.animatedScroll=this.targetScroll=t,this.setScroll(this.scroll),this.reset(),this.preventNextNativeScrollEvent(),this.emit(),null==h||h(this),void(this.userData={});c||(this.targetScroll=t),this.animate.fromTo(this.animatedScroll,t,{duration:o,easing:n,lerp:l,onStart:()=>{s&&(this.isLocked=!0),this.isScrolling="smooth",null==r||r(this)},onUpdate:(t,i)=>{this.isScrolling="smooth",this.lastVelocity=this.velocity,this.velocity=t-this.animatedScroll,this.direction=Math.sign(this.velocity),this.animatedScroll=t,this.setScroll(this.scroll),c&&(this.targetScroll=t),i||this.emit(),i&&(this.reset(),this.emit(),null==h||h(this),this.userData={},this.preventNextNativeScrollEvent())}})}}}preventNextNativeScrollEvent(){this._preventNextNativeScrollEvent=!0,requestAnimationFrame((()=>{this._preventNextNativeScrollEvent=!1}))}get rootElement(){return this.options.wrapper===window?document.documentElement:this.options.wrapper}get limit(){return this.options.__experimental__naiveDimensions?this.isHorizontal?this.rootElement.scrollWidth-this.rootElement.clientWidth:this.rootElement.scrollHeight-this.rootElement.clientHeight:this.dimensions.limit[this.isHorizontal?"x":"y"]}get isHorizontal(){return"horizontal"===this.options.orientation}get actualScroll(){return this.isHorizontal?this.rootElement.scrollLeft:this.rootElement.scrollTop}get scroll(){return this.options.infinite?function modulo(t,i){return(t%i+i)%i}(this.animatedScroll,this.limit):this.animatedScroll}get progress(){return 0===this.limit?1:this.scroll/this.limit}get isScrolling(){return this._isScrolling}set isScrolling(t){this._isScrolling!==t&&(this._isScrolling=t,this.updateClassName())}get isStopped(){return this._isStopped}set isStopped(t){this._isStopped!==t&&(this._isStopped=t,this.updateClassName())}get isLocked(){return this._isLocked}set isLocked(t){this._isLocked!==t&&(this._isLocked=t,this.updateClassName())}get isSmooth(){return"smooth"===this.isScrolling}get className(){let t="lenis";return this.isStopped&&(t+=" lenis-stopped"),this.isLocked&&(t+=" lenis-locked"),this.isScrolling&&(t+=" lenis-scrolling"),"smooth"===this.isScrolling&&(t+=" lenis-smooth"),t}updateClassName(){this.cleanUpClassName(),this.rootElement.className=`${this.rootElement.className} ${this.className}`.trim()}cleanUpClassName(){this.rootElement.className=this.rootElement.className.replace(/lenis(-\w+)?/g,"").trim()}}}));
+
+
+</script>
+<script>
+/* Game Over DXB — homepage interactions (vanilla JS, no dependencies) */
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const PRODUCTS = window.GO_PRODUCTS || [];
+  const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+  const fmt = n => n.toLocaleString('en-US');
+  /* Smooth scrolling (Lenis); native smooth scroll is the fallback */
+  let lenis = null;
+  if (window.Lenis && !reduce) {
+    lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  }
+  const scrollToEl = target => {
+    if (lenis) lenis.scrollTo(target, { offset: typeof target === 'number' ? 0 : -150 });
+    else if (typeof target === 'number') scrollTo({ top: target, behavior: reduce ? 'auto' : 'smooth' });
+    else target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const id = a.getAttribute('href');
+    e.preventDefault();
+    if (id.length > 1) { const t = document.querySelector(id); if (t) scrollToEl(t); }
+  });
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  /* Toast */
+  const toastEl = $('[data-toast]');
+  let toastT;
+  const toast = msg => {
+    toastEl.innerHTML = '<svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>' + esc(msg);
+    toastEl.classList.add('is-on');
+    clearTimeout(toastT);
+    toastT = setTimeout(() => toastEl.classList.remove('is-on'), 2200);
+  };
+
+  /* Announcement ticker */
+  const ticks = $$('[data-ticker] p');
+  if (ticks.length > 1 && !reduce) {
+    let t = 0;
+    setInterval(() => { ticks[t].classList.remove('is-active'); t = (t + 1) % ticks.length; ticks[t].classList.add('is-active'); }, 4000);
+  }
+
+  /* Sticky header shadow */
+  const hdr = $('[data-header]');
+  const onScroll = () => hdr.classList.toggle('is-stuck', scrollY > 10);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* Search with live suggestions */
+  const input = $('[data-search-input]'), sug = $('[data-suggest]'), list = $('[data-suggest-list]');
+  let hl = -1;
+  const render = q => {
+    const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const hits = (words.length ? PRODUCTS.filter(p => words.every(w => (p.brand + ' ' + p.name).toLowerCase().includes(w))) : PRODUCTS.filter(p => p.was)).slice(0, 6);
+    hl = -1;
+    if (!hits.length) { list.innerHTML = '<li class="suggest__empty">No products match “' + esc(q) + '”.</li>'; return; }
+    const mark = s => { let out = esc(s); words.forEach(w => { out = out.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>'); }); return out; };
+    list.innerHTML = hits.map(p => `<li><a href="#"><img src="${p.img}" alt=""><p>${mark(p.name)}</p><b>AED ${fmt(p.price)}</b></a></li>`).join('');
+  };
+  input.addEventListener('focus', () => { render(input.value); sug.hidden = false; });
+  input.addEventListener('input', () => render(input.value));
+  input.addEventListener('keydown', e => {
+    const items = $$('a', list);
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); hl = (hl + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+      items.forEach((a, i) => a.classList.toggle('is-hl', i === hl));
+    } else if (e.key === 'Escape') { sug.hidden = true; input.blur(); }
+  });
+  $$('[data-q]', sug).forEach(b => b.addEventListener('click', () => { input.value = b.dataset.q; render(b.dataset.q); input.focus(); }));
+  document.addEventListener('click', e => { if (!e.target.closest('[data-search]')) sug.hidden = true; });
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); input.focus(); }
+  });
+
+  /* Mega menu */
+  const megaBtn = $('[data-mega-toggle]'), mega = $('[data-mega]');
+  const setMega = open => { mega.hidden = !open; megaBtn.setAttribute('aria-expanded', open); };
+  megaBtn.addEventListener('click', e => { e.stopPropagation(); setMega(mega.hidden); });
+  document.addEventListener('click', e => { if (!e.target.closest('[data-mega]')) setMega(false); });
+
+  /* Hero carousel with story progress */
+  const slider = $('[data-slider]');
+  if (slider) {
+    const slides = $$('.slide', slider), stories = $$('.story', slider), DUR = 6000;
+    let i = 0, timer, started = 0, left = DUR;
+    const go = n => {
+      i = (n + slides.length) % slides.length;
+      slides.forEach((s, k) => s.classList.toggle('is-active', k === i));
+      stories.forEach((s, k) => {
+        s.classList.toggle('is-done', k < i);
+        s.classList.remove('is-active'); void s.offsetWidth;
+        s.classList.toggle('is-active', k === i);
+        s.setAttribute('aria-selected', k === i);
+      });
+      left = DUR; schedule();
+    };
+    const schedule = () => { clearTimeout(timer); if (reduce) return; started = Date.now(); timer = setTimeout(() => go(i + 1), left); };
+    slider.style.setProperty('--dur', DUR + 'ms');
+    stories.forEach((s, k) => s.addEventListener('click', () => go(k)));
+    slider.addEventListener('mouseenter', () => { clearTimeout(timer); left -= Date.now() - started; slider.classList.add('is-paused'); });
+    slider.addEventListener('mouseleave', () => { slider.classList.remove('is-paused'); schedule(); });
+    let x0 = null;
+    slider.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    slider.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    go(0);
+  }
+
+  /* Deal-of-the-day countdown (to midnight, Dubai time) */
+  const cd = $('[data-countdown]');
+  if (cd) {
+    const tick = () => {
+      const now = new Date();
+      const dubai = new Date(now.getTime() + (now.getTimezoneOffset() + 240) * 60000);
+      const s = 86400 - (dubai.getHours() * 3600 + dubai.getMinutes() * 60 + dubai.getSeconds());
+      $('[data-h]', cd).textContent = String(Math.floor(s / 3600)).padStart(2, '0');
+      $('[data-m]', cd).textContent = String(Math.floor(s % 3600 / 60)).padStart(2, '0');
+      $('[data-s]', cd).textContent = String(s % 60).padStart(2, '0');
+    };
+    tick(); setInterval(tick, 1000);
+  }
+
+  /* Copy promo code */
+  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); toast('Code ' + b.dataset.copy + ' copied'); }
+    catch { toast('Use code ' + b.dataset.copy + ' at checkout'); }
+  }));
+
+  /* Storage helpers */
+  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+  /* Wishlist */
+  let wish = load('go_wish', []);
+  const syncWish = () => {
+    $$('[data-wish-count]').forEach(el => { el.textContent = wish.length; });
+    $$('.card').forEach(c => { const b = $('[data-wish]', c); if (b) b.setAttribute('aria-pressed', wish.includes(+c.dataset.id)); });
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-wish]'); if (!b) return;
+    e.preventDefault();
+    const id = +b.closest('.card').dataset.id;
+    wish = wish.includes(id) ? wish.filter(x => x !== id) : [...wish, id];
+    save('go_wish', wish); syncWish();
+    toast(wish.includes(id) ? 'Saved to wishlist' : 'Removed from wishlist');
+  });
+
+  /* Cart */
+  let cart = load('go_cart', {});
+  const itemsEl = $('[data-cart-items]');
+  const emptyHTML = itemsEl.innerHTML;
+  const syncCart = () => {
+    const ids = Object.keys(cart).filter(id => byId[id]);
+    const n = ids.reduce((a, id) => a + cart[id], 0);
+    const total = ids.reduce((a, id) => a + cart[id] * byId[id].price, 0);
+    $$('[data-cart-count]').forEach(el => { el.textContent = n; });
+    $$('[data-cart-total]').forEach(el => { el.textContent = 'AED ' + fmt(total); });
+    itemsEl.innerHTML = ids.length ? ids.map(id => {
+      const p = byId[id];
+      return `<div class="line"><img src="${p.img}" alt=""><div><p>${esc(p.name)}</p><div class="line__row"><div class="qty"><button type="button" data-qty="${id}" data-d="-1" aria-label="Decrease">−</button><span>${cart[id]}</span><button type="button" data-qty="${id}" data-d="1" aria-label="Increase">+</button></div><b>AED ${fmt(p.price * cart[id])}</b></div></div></div>`;
+    }).join('') : emptyHTML;
+  };
+  document.addEventListener('click', e => {
+    const add = e.target.closest('[data-add]');
+    if (add) {
+      e.preventDefault();
+      const id = add.dataset.add; cart[id] = (cart[id] || 0) + 1; save('go_cart', cart); syncCart();
+      add.classList.add('is-added'); setTimeout(() => add.classList.remove('is-added'), 1200);
+      const c = $('.hdr__cart'); c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump');
+      toast('Added to cart');
+      return;
+    }
+    const q = e.target.closest('[data-qty]');
+    if (q) { const id = q.dataset.qty; cart[id] = (cart[id] || 0) + +q.dataset.d; if (cart[id] <= 0) delete cart[id]; save('go_cart', cart); syncCart(); }
+  });
+
+  /* Drawers */
+  const scrim = $('[data-scrim]');
+  let openDrawer = null;
+  const close = () => {
+    if (!openDrawer) return;
+    const d = openDrawer; openDrawer = null;
+    d.classList.remove('is-open'); scrim.classList.remove('is-open');
+    setTimeout(() => { d.hidden = true; scrim.hidden = true; }, reduce ? 0 : 320);
+    document.body.style.overflow = ''; lenis?.start();
+  };
+  const open = name => {
+    close();
+    const d = $(`[data-drawer="${name}"]`); if (!d) return;
+    d.hidden = false; scrim.hidden = false;
+    requestAnimationFrame(() => { d.classList.add('is-open'); scrim.classList.add('is-open'); });
+    openDrawer = d; document.body.style.overflow = 'hidden'; lenis?.stop();
+    setTimeout(() => $('[data-drawer-close]', d)?.focus(), 50);
+  };
+  $$('[data-drawer-open]').forEach(b => b.addEventListener('click', () => open(b.dataset.drawerOpen)));
+  $$('[data-drawer-close]').forEach(b => b.addEventListener('click', close));
+  scrim.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); setMega(false); } });
+  $$('.drawer a[href^="#"]').forEach(a => a.addEventListener('click', close));
+
+  /* Most popular filter */
+  const seg = $('[data-filter]'), grid = $('[data-filter-grid]');
+  if (seg) seg.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    $$('button', seg).forEach(x => { x.classList.toggle('is-active', x === b); x.setAttribute('aria-selected', x === b); });
+    $$('.card', grid).forEach(c => c.classList.toggle('is-hidden', b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f));
+  });
+
+  /* Row arrows */
+  $$('[data-scroll]').forEach(b => b.addEventListener('click', () => {
+    const row = document.getElementById(b.dataset.scroll);
+    row.scrollBy({ left: +b.dataset.dir * row.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth' });
+  }));
+
+  /* Swipe carousels with arrows + dots (phone spotlight) */
+  $$('[data-carousel]').forEach(nav => {
+    const track = document.getElementById(nav.dataset.carousel);
+    if (!track) return;
+    const items = [...track.children], dots = $$('[data-dot]', nav);
+    const prev = $('[data-prev]', nav), next = $('[data-next]', nav);
+    const current = () => {
+      const x = track.scrollLeft + items[0].offsetWidth * 0.5;
+      let k = 0; items.forEach((it, n) => { if (it.offsetLeft - items[0].offsetLeft <= x) k = n; });
+      return k;
+    };
+    const goTo = k => {
+      k = Math.max(0, Math.min(items.length - 1, k));
+      track.scrollTo({ left: items[k].offsetLeft - items[0].offsetLeft, behavior: reduce ? 'auto' : 'smooth' });
+    };
+    const update = () => {
+      const k = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4 ? items.length - 1 : current();
+      dots.forEach((d, n) => { d.classList.toggle('is-active', n === k); d.setAttribute('aria-selected', n === k); });
+      prev.disabled = track.scrollLeft <= 4;
+      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+    };
+    prev.addEventListener('click', () => goTo(current() - 1));
+    next.addEventListener('click', () => goTo(current() + 1));
+    dots.forEach((d, n) => d.addEventListener('click', () => goTo(n)));
+    track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+    addEventListener('resize', update);
+    update();
+  });
+
+  /* Footer accordions closed on phones */
+  if (matchMedia('(max-width:760px)').matches) $$('.ftr__links details').forEach(d => d.removeAttribute('open'));
+
+  /* Newsletter */
+  const join = $('[data-join]');
+  if (join) join.addEventListener('submit', () => { if (join.checkValidity()) { toast('Thanks — you’re on the list'); join.reset(); } });
+
+  /* Back to top */
+  $('[data-totop]')?.addEventListener('click', () => scrollToEl(0));
+
+  syncWish(); syncCart();
+})();
+
+</script>
+<script>document.querySelectorAll("[data-img]").forEach(function(el){el.src=IMG[+el.getAttribute("data-img")];});</script>
+
+<nav aria-label="Choose homepage concept" style="position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:9999;display:flex;align-items:center;gap:4px;background:#111;color:#fff;border-radius:999px;padding:6px 8px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-family:system-ui,sans-serif;font-size:13px;max-width:96vw;overflow-x:auto"><span style="opacity:.6;padding:0 6px">Concepts</span><a href="/" style="color:#fff;text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap">Concept 1</a><a href="/concept-2/" style="color:#fff;text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap">Concept 2</a><a href="/concept-3/" style="color:#fff;text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap">Concept 3</a><a href="/concept-4/" style="color:#fff;text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap">Concept 4</a><a href="/concept-5/" style="color:#fff;text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap;background:#e10600;font-weight:700">Concept 5</a></nav>
+</body>
+</html>
