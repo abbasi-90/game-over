@@ -1,5 +1,5 @@
-:HL["/concept-3/_next/static/chunks/0z86h7c_fchf7.css","style"]
+:HL["/concept-3/_next/static/chunks/05joj7alboj8g.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Space+Mono:wght@400;700&family=Noto+Kufi+Arabic:wght@500;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"products","h":64,"c":"$Q2"}]]
-0:{"b":"-iZUTuCC3-_OgEcv2tYs8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"bbfLO9P_JsQmznpytrwlV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
